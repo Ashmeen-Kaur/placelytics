@@ -1,0 +1,876 @@
+student_id,title,description,technology_stack,quality_score
+SYN2027ELE001,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",62.3
+SYN2027ELE001,Smart Irrigation Controller,Sensor-driven irrigation prototype.,"Arduino, C++, Sensors",61.2
+SYN2027ELE001,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,55.1
+SYN2027ITD001,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",57.6
+SYN2027ITD001,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",74.7
+SYN2027ITD001,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",74.3
+SYN2027MEC001,Home Energy Monitor,Measures and logs household power usage.,"Microcontroller, Python",46.8
+SYN2027CSE001,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",75.9
+SYN2027CIV001,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",73.4
+SYN2027CIV001,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",62.3
+SYN2027CIV001,Home Energy Monitor,Measures and logs household power usage.,"Microcontroller, Python",71.5
+SYN2027ELE003,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",44.0
+SYN2027ELE004,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",43.0
+SYN2027CSE002,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",71.6
+SYN2027CSE002,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",65.3
+SYN2027ITD002,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",25.8
+SYN2027DSC001,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",61.1
+SYN2027CIV002,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",70.5
+SYN2027CIV002,Home Energy Monitor,Measures and logs household power usage.,"Microcontroller, Python",70.1
+SYN2027CIV002,Smart Irrigation Controller,Sensor-driven irrigation prototype.,"Arduino, C++, Sensors",68.4
+SYN2027MEC002,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",72.3
+SYN2027MEC002,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",92.8
+SYN2027MEC002,Smart Irrigation Controller,Sensor-driven irrigation prototype.,"Arduino, C++, Sensors",63.5
+SYN2027ITD003,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",42.5
+SYN2027ECE002,Smart Irrigation Controller,Sensor-driven irrigation prototype.,"Arduino, C++, Sensors",44.0
+SYN2027ECE002,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,28.6
+SYN2027ECE002,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",38.4
+SYN2027CSE003,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",37.1
+SYN2027MEC003,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,43.4
+SYN2027MEC003,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",56.2
+SYN2027MEC003,Home Energy Monitor,Measures and logs household power usage.,"Microcontroller, Python",44.4
+SYN2027ELE005,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",82.9
+SYN2027ELE005,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",84.6
+SYN2027ELE005,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",78.3
+SYN2027ELE005,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",89.6
+SYN2027ELE005,Home Energy Monitor,Measures and logs household power usage.,"Microcontroller, Python",92.3
+SYN2027DSC002,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",48.3
+SYN2027DSC002,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",44.8
+SYN2027DSC002,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",34.6
+SYN2027CIV003,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",37.7
+SYN2027CIV003,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,46.9
+SYN2027CIV003,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",43.9
+SYN2027MEC004,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",62.8
+SYN2027ELE006,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",32.9
+SYN2027AIM002,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",55.1
+SYN2027AIM002,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",52.6
+SYN2027ITD004,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",52.6
+SYN2027CSE004,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",42.7
+SYN2027CSE004,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",53.6
+SYN2027CSE005,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",86.2
+SYN2027CSE005,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",79.6
+SYN2027CSE005,Library Management System,CRUD system with fines and reports.,"Java, MySQL",81.9
+SYN2027CSE005,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",68.1
+SYN2027ELE007,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",63.4
+SYN2027ELE008,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",70.1
+SYN2027ELE008,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",77.5
+SYN2027CIV004,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",61.8
+SYN2027CIV004,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",45.3
+SYN2027CIV004,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",70.0
+SYN2027DSC003,Library Management System,CRUD system with fines and reports.,"Java, MySQL",85.2
+SYN2027DSC003,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",68.2
+SYN2027DSC003,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",92.5
+SYN2027DSC003,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",69.1
+SYN2027DSC004,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",74.2
+SYN2027ITD005,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",68.6
+SYN2027ITD005,Library Management System,CRUD system with fines and reports.,"Java, MySQL",45.9
+SYN2027ITD005,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",64.2
+SYN2027CSE006,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",98.0
+SYN2027CSE006,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",98.0
+SYN2027CSE006,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",98.0
+SYN2027CSE006,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",97.0
+SYN2027CSE006,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",97.7
+SYN2027ITD006,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",53.0
+SYN2027ITD006,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",53.7
+SYN2027ITD006,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",71.4
+SYN2027ECE004,Home Energy Monitor,Measures and logs household power usage.,"Microcontroller, Python",72.6
+SYN2027ITD007,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",53.5
+SYN2027ITD007,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",61.1
+SYN2027ELE009,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,64.7
+SYN2027DSC005,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",52.5
+SYN2027DSC005,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",30.0
+SYN2027MEC006,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",63.5
+SYN2027MEC007,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",10.0
+SYN2027DSC006,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",67.2
+SYN2027DSC006,Library Management System,CRUD system with fines and reports.,"Java, MySQL",79.2
+SYN2027DSC006,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",62.4
+SYN2027DSC006,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",72.3
+SYN2027ELE010,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,38.4
+SYN2027CSE007,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",32.2
+SYN2027CSE007,Library Management System,CRUD system with fines and reports.,"Java, MySQL",48.9
+SYN2027AIM006,Library Management System,CRUD system with fines and reports.,"Java, MySQL",79.0
+SYN2027AIM006,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",72.8
+SYN2027AIM006,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",72.9
+SYN2027CSE008,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",45.1
+SYN2027CSE008,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",57.9
+SYN2027ELE012,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",66.3
+SYN2027ELE012,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",58.1
+SYN2027ELE012,Smart Irrigation Controller,Sensor-driven irrigation prototype.,"Arduino, C++, Sensors",53.9
+SYN2027ELE012,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",71.2
+SYN2027ELE013,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",76.4
+SYN2027ELE013,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",55.3
+SYN2027ITD008,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",67.2
+SYN2027ITD008,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",94.5
+SYN2027ITD008,Library Management System,CRUD system with fines and reports.,"Java, MySQL",49.9
+SYN2027ECE006,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",60.3
+SYN2027ECE006,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",60.7
+SYN2027ECE006,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,66.2
+SYN2027ECE006,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",71.6
+SYN2027CSE009,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",58.6
+SYN2027CSE009,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",58.5
+SYN2027CSE009,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",51.4
+SYN2027CSE010,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",69.1
+SYN2027CSE010,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",46.9
+SYN2028ECE001,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",31.8
+SYN2028ECE001,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",55.7
+SYN2028ITD001,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",68.4
+SYN2028ECE002,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",62.9
+SYN2028ECE002,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",55.6
+SYN2028ECE003,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",59.4
+SYN2028ECE004,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",68.5
+SYN2028ECE004,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",83.7
+SYN2028ECE004,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,52.0
+SYN2028ECE005,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",30.3
+SYN2028DSC001,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",25.3
+SYN2028DSC001,Library Management System,CRUD system with fines and reports.,"Java, MySQL",52.6
+SYN2028CSE001,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",47.5
+SYN2028ITD002,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",47.8
+SYN2028AIM001,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",43.2
+SYN2028AIM001,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",51.4
+SYN2028AIM001,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",53.6
+SYN2028MEC001,Home Energy Monitor,Measures and logs household power usage.,"Microcontroller, Python",51.0
+SYN2028AIM002,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",43.0
+SYN2028AIM002,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",37.8
+SYN2028CSE002,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",54.0
+SYN2028CSE002,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",75.5
+SYN2028AIM003,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",60.3
+SYN2028AIM004,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",87.4
+SYN2028AIM004,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",87.9
+SYN2028ECE006,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",51.5
+SYN2028ECE007,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",40.3
+SYN2028ECE007,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",60.6
+SYN2028ECE008,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",62.0
+SYN2028DSC003,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",82.2
+SYN2028DSC003,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",63.8
+SYN2028DSC003,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",86.5
+SYN2028DSC003,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",63.8
+SYN2028MEC002,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",51.7
+SYN2028MEC002,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,54.0
+SYN2028CSE003,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",38.0
+SYN2028ELE003,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",98.0
+SYN2028ELE003,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,98.0
+SYN2028ELE003,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",85.2
+SYN2028ELE003,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",94.1
+SYN2028ELE003,Smart Irrigation Controller,Sensor-driven irrigation prototype.,"Arduino, C++, Sensors",98.0
+SYN2028ITD003,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",70.4
+SYN2028ITD003,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",46.4
+SYN2028ITD003,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",72.1
+SYN2028CSE006,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",59.1
+SYN2028ITD004,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",81.4
+SYN2028ITD004,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",61.6
+SYN2028CSE007,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",60.3
+SYN2028ITD005,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",46.5
+SYN2028ITD005,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",27.8
+SYN2028DSC004,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",54.4
+SYN2028DSC004,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",55.8
+SYN2028DSC004,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",65.6
+SYN2028DSC005,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",60.1
+SYN2028DSC005,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",53.6
+SYN2028DSC005,Library Management System,CRUD system with fines and reports.,"Java, MySQL",67.6
+SYN2028ECE009,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",98.0
+SYN2028ECE009,Smart Irrigation Controller,Sensor-driven irrigation prototype.,"Arduino, C++, Sensors",87.2
+SYN2028DSC006,Library Management System,CRUD system with fines and reports.,"Java, MySQL",31.7
+SYN2028CSE008,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",73.7
+SYN2028CSE008,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",81.2
+SYN2028CSE009,Library Management System,CRUD system with fines and reports.,"Java, MySQL",74.4
+SYN2028CSE009,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",66.2
+SYN2028CIV001,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",76.0
+SYN2028CIV001,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",85.0
+SYN2028CIV002,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",49.2
+SYN2028CIV002,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",40.4
+SYN2028ELE005,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,53.1
+SYN2028ELE005,Smart Irrigation Controller,Sensor-driven irrigation prototype.,"Arduino, C++, Sensors",47.9
+SYN2028AIM005,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",57.9
+SYN2028AIM005,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",53.0
+SYN2028AIM005,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",72.0
+SYN2028AIM005,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",51.0
+SYN2028CIV003,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",82.1
+SYN2028CIV003,Smart Irrigation Controller,Sensor-driven irrigation prototype.,"Arduino, C++, Sensors",60.8
+SYN2028CIV003,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",75.8
+SYN2028ELE006,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",60.9
+SYN2028ELE006,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",62.5
+SYN2028ELE007,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",45.2
+SYN2028ITD006,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",51.2
+SYN2028AIM006,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",57.6
+SYN2028AIM006,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",57.0
+SYN2028AIM006,Library Management System,CRUD system with fines and reports.,"Java, MySQL",53.7
+SYN2028AIM006,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",69.6
+SYN2028CSE010,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",72.4
+SYN2028CSE010,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",77.0
+SYN2028CSE010,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",85.2
+SYN2028CIV004,Home Energy Monitor,Measures and logs household power usage.,"Microcontroller, Python",37.3
+SYN2028CIV004,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",59.7
+SYN2028CIV004,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",70.5
+SYN2028AIM007,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",70.9
+SYN2028AIM007,Library Management System,CRUD system with fines and reports.,"Java, MySQL",71.9
+SYN2028AIM007,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",69.8
+SYN2028AIM007,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",92.2
+SYN2028DSC007,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",59.4
+SYN2028DSC007,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",66.9
+SYN2028DSC007,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",75.0
+SYN2028DSC007,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",60.6
+SYN2028ECE010,Home Energy Monitor,Measures and logs household power usage.,"Microcontroller, Python",60.2
+SYN2028ECE010,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",66.6
+SYN2028AIM008,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",61.0
+SYN2028AIM008,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",86.5
+SYN2028AIM008,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",72.6
+SYN2028MEC003,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,31.7
+SYN2028ELE008,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",52.6
+SYN2028ELE008,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",66.6
+SYN2028ELE009,Smart Irrigation Controller,Sensor-driven irrigation prototype.,"Arduino, C++, Sensors",62.9
+SYN2028ELE009,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",49.9
+SYN2028ITD008,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",85.4
+SYN2028ITD008,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",58.3
+SYN2028ITD008,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",71.5
+SYN2028ITD008,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",76.5
+SYN2028ECE011,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",81.9
+SYN2028ECE011,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,75.2
+SYN2028ECE011,Home Energy Monitor,Measures and logs household power usage.,"Microcontroller, Python",54.7
+SYN2028ECE011,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",88.1
+SYN2024ECE001,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",50.0
+SYN2024ITD001,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",50.5
+SYN2024ITD001,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",34.9
+SYN2024CSE002,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",43.4
+SYN2024CSE002,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",74.3
+SYN2024ITD002,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",58.8
+SYN2024ITD002,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",73.1
+SYN2024ITD002,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",68.0
+SYN2024ITD002,Library Management System,CRUD system with fines and reports.,"Java, MySQL",53.9
+SYN2024CSE003,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",60.1
+SYN2024CSE003,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",66.7
+SYN2024CSE003,Library Management System,CRUD system with fines and reports.,"Java, MySQL",77.0
+SYN2024CSE003,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",85.2
+SYN2024CSE004,Library Management System,CRUD system with fines and reports.,"Java, MySQL",68.8
+SYN2024CSE004,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",72.4
+SYN2024ECE003,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",79.6
+SYN2024ECE003,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",59.5
+SYN2024ECE003,Smart Irrigation Controller,Sensor-driven irrigation prototype.,"Arduino, C++, Sensors",77.9
+SYN2024AIM001,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",52.6
+SYN2024AIM001,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",71.1
+SYN2024CIV001,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",65.8
+SYN2024CIV001,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",58.9
+SYN2024DSC002,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",48.7
+SYN2024CSE005,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",65.4
+SYN2024CSE005,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",62.6
+SYN2024CIV002,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",40.3
+SYN2024ITD003,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",35.1
+SYN2024ITD003,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",60.4
+SYN2024ELE001,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",56.8
+SYN2024ELE001,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,74.5
+SYN2024ELE001,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",51.9
+SYN2024CSE006,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",66.4
+SYN2024CSE006,Library Management System,CRUD system with fines and reports.,"Java, MySQL",58.1
+SYN2024CSE006,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",68.1
+SYN2024CSE006,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",71.8
+SYN2024ITD004,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",35.3
+SYN2024ITD005,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",70.9
+SYN2024ITD005,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",57.7
+SYN2024CIV003,Smart Irrigation Controller,Sensor-driven irrigation prototype.,"Arduino, C++, Sensors",62.9
+SYN2024ECE006,Home Energy Monitor,Measures and logs household power usage.,"Microcontroller, Python",65.1
+SYN2024ECE006,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",56.6
+SYN2024ITD006,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",55.9
+SYN2024DSC003,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",72.4
+SYN2024DSC003,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",65.3
+SYN2024DSC003,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",63.9
+SYN2024DSC003,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",75.1
+SYN2024ITD007,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",50.5
+SYN2024ITD007,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",67.3
+SYN2024ITD008,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",59.8
+SYN2024CSE007,Library Management System,CRUD system with fines and reports.,"Java, MySQL",75.2
+SYN2024CSE007,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",52.0
+SYN2024MEC001,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",67.4
+SYN2024MEC001,Smart Irrigation Controller,Sensor-driven irrigation prototype.,"Arduino, C++, Sensors",69.0
+SYN2024MEC001,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",73.9
+SYN2024MEC002,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",70.0
+SYN2024MEC002,Home Energy Monitor,Measures and logs household power usage.,"Microcontroller, Python",68.0
+SYN2024MEC002,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",67.4
+SYN2024MEC002,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",52.1
+SYN2024CSE008,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",41.2
+SYN2024CSE009,Library Management System,CRUD system with fines and reports.,"Java, MySQL",78.0
+SYN2024CSE009,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",86.6
+SYN2024CSE009,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",55.0
+SYN2024AIM003,Library Management System,CRUD system with fines and reports.,"Java, MySQL",86.3
+SYN2024AIM003,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",95.3
+SYN2024AIM003,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",98.0
+SYN2024AIM003,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",94.8
+SYN2024AIM003,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",83.8
+SYN2024ELE002,Smart Irrigation Controller,Sensor-driven irrigation prototype.,"Arduino, C++, Sensors",42.7
+SYN2024CSE010,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",67.4
+SYN2024CSE010,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",71.8
+SYN2024AIM004,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",44.0
+SYN2024CSE011,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",68.6
+SYN2024CSE011,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",83.1
+SYN2024CSE011,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",89.7
+SYN2024ECE010,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,66.2
+SYN2024DSC004,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",46.9
+SYN2024DSC004,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",54.3
+SYN2024DSC004,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",55.1
+SYN2024MEC003,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",77.5
+SYN2024MEC003,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",84.8
+SYN2024MEC003,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",58.9
+SYN2024MEC004,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",71.1
+SYN2024MEC004,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",76.4
+SYN2024MEC004,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",60.1
+SYN2024MEC004,Home Energy Monitor,Measures and logs household power usage.,"Microcontroller, Python",70.3
+SYN2024DSC005,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",35.4
+SYN2024DSC005,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",43.8
+SYN2024AIM005,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",76.9
+SYN2024AIM005,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",80.1
+SYN2024AIM005,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",79.9
+SYN2024ITD009,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",32.4
+SYN2024ITD009,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",55.3
+SYN2024ITD009,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",47.1
+SYN2024AIM006,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",79.0
+SYN2024AIM006,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",71.1
+SYN2024CIV006,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",46.9
+SYN2024CSE012,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",69.3
+SYN2024CSE012,Library Management System,CRUD system with fines and reports.,"Java, MySQL",53.6
+SYN2024CSE013,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",50.1
+SYN2024CSE013,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",42.4
+SYN2024ITD010,Library Management System,CRUD system with fines and reports.,"Java, MySQL",79.0
+SYN2024ITD010,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",64.1
+SYN2024ITD010,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",72.8
+SYN2024CIV007,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",40.4
+SYN2024MEC005,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",58.5
+SYN2024ELE004,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",53.3
+SYN2024ELE004,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,66.7
+SYN2024ELE004,Smart Irrigation Controller,Sensor-driven irrigation prototype.,"Arduino, C++, Sensors",67.3
+SYN2024MEC006,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",67.1
+SYN2024MEC006,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",49.7
+SYN2024MEC006,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",65.1
+SYN2024MEC007,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",40.1
+SYN2024MEC007,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",64.6
+SYN2024ITD011,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",67.7
+SYN2024ITD011,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",59.5
+SYN2024DSC006,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",52.8
+SYN2024ELE005,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",56.8
+SYN2024DSC007,Library Management System,CRUD system with fines and reports.,"Java, MySQL",41.6
+SYN2024DSC007,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",52.3
+SYN2024AIM007,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",51.3
+SYN2024AIM007,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",55.9
+SYN2024AIM008,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",39.7
+SYN2024AIM008,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",50.9
+SYN2024CSE015,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",47.5
+SYN2024CSE015,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",48.7
+SYN2024MEC008,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,52.3
+SYN2024AIM009,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",73.8
+SYN2024AIM009,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",73.3
+SYN2024ECE012,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,53.7
+SYN2024ECE012,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",41.4
+SYN2024MEC009,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",49.8
+SYN2024MEC009,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",47.5
+SYN2024AIM010,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",56.3
+SYN2024AIM010,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",69.7
+SYN2024AIM010,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",67.2
+SYN2024AIM010,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",88.0
+SYN2024DSC008,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",70.1
+SYN2024DSC008,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",56.6
+SYN2024DSC008,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",53.4
+SYN2024DSC008,Library Management System,CRUD system with fines and reports.,"Java, MySQL",75.9
+SYN2024ELE007,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,44.3
+SYN2024ELE007,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",38.1
+SYN2024ELE007,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",53.0
+SYN2024CIV009,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",81.1
+SYN2024CIV009,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",89.5
+SYN2024CIV009,Smart Irrigation Controller,Sensor-driven irrigation prototype.,"Arduino, C++, Sensors",82.7
+SYN2024CIV009,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",82.6
+SYN2024ITD012,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",51.6
+SYN2024CSE017,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",71.5
+SYN2024CSE017,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",58.9
+SYN2024CSE017,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",59.9
+SYN2024AIM011,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",46.3
+SYN2024CSE019,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",87.8
+SYN2024CSE019,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",79.2
+SYN2024CSE019,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",75.5
+SYN2024ECE013,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",66.4
+SYN2024ECE013,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",57.8
+SYN2024ECE013,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",59.5
+SYN2024ITD013,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",51.7
+SYN2024ITD013,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",54.9
+SYN2024ELE008,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",72.4
+SYN2024ELE008,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",74.9
+SYN2024ELE008,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,48.6
+SYN2024ECE014,Home Energy Monitor,Measures and logs household power usage.,"Microcontroller, Python",83.8
+SYN2024ECE014,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",57.4
+SYN2024ECE014,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,67.8
+SYN2024AIM012,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",78.6
+SYN2024MEC010,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",50.7
+SYN2024ELE009,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",46.5
+SYN2024ELE009,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",57.5
+SYN2024ELE009,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,52.2
+SYN2024ELE010,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",34.4
+SYN2024CSE022,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",50.8
+SYN2024CSE022,Library Management System,CRUD system with fines and reports.,"Java, MySQL",50.5
+SYN2024CIV010,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",54.6
+SYN2024CIV010,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",66.0
+SYN2024DSC009,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",46.8
+SYN2024DSC009,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",44.8
+SYN2024DSC009,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",47.6
+SYN2024DSC010,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",79.9
+SYN2024DSC010,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",57.6
+SYN2024ITD014,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",39.4
+SYN2024ITD014,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",41.9
+SYN2024ITD014,Library Management System,CRUD system with fines and reports.,"Java, MySQL",53.1
+SYN2024ECE015,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",65.3
+SYN2024ECE015,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",72.1
+SYN2024ECE015,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",57.8
+SYN2024CIV011,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",69.2
+SYN2024CIV011,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",73.0
+SYN2024AIM013,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",81.5
+SYN2024AIM013,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",53.5
+SYN2024CSE023,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",53.8
+SYN2024CSE023,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",47.2
+SYN2024ECE016,Home Energy Monitor,Measures and logs household power usage.,"Microcontroller, Python",42.8
+SYN2024ECE016,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",42.3
+SYN2024ECE016,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",57.2
+SYN2024ECE017,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",58.4
+SYN2024ECE017,Smart Irrigation Controller,Sensor-driven irrigation prototype.,"Arduino, C++, Sensors",56.6
+SYN2024CSE024,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",34.2
+SYN2025CSE001,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",55.1
+SYN2025ITD001,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",30.6
+SYN2025CIV001,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",58.7
+SYN2025CIV001,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",55.7
+SYN2025CIV002,Home Energy Monitor,Measures and logs household power usage.,"Microcontroller, Python",77.8
+SYN2025MEC001,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",49.8
+SYN2025MEC001,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",70.4
+SYN2025ITD002,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",78.2
+SYN2025ITD002,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",80.4
+SYN2025ITD002,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",69.1
+SYN2025ITD002,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",62.0
+SYN2025ELE001,Smart Irrigation Controller,Sensor-driven irrigation prototype.,"Arduino, C++, Sensors",58.5
+SYN2025CSE002,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",66.9
+SYN2025CSE002,Library Management System,CRUD system with fines and reports.,"Java, MySQL",76.1
+SYN2025CSE003,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",46.1
+SYN2025MEC002,Home Energy Monitor,Measures and logs household power usage.,"Microcontroller, Python",44.3
+SYN2025AIM001,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",81.4
+SYN2025AIM001,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",88.9
+SYN2025AIM001,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",68.3
+SYN2025AIM001,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",80.7
+SYN2025ECE002,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",63.7
+SYN2025MEC004,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,83.4
+SYN2025MEC004,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",82.8
+SYN2025MEC004,Home Energy Monitor,Measures and logs household power usage.,"Microcontroller, Python",60.6
+SYN2025MEC004,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",50.7
+SYN2025ITD004,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",72.4
+SYN2025ITD004,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",76.6
+SYN2025DSC001,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",71.7
+SYN2025DSC001,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",64.0
+SYN2025ITD005,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",49.4
+SYN2025ECE004,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",92.1
+SYN2025ECE004,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",88.4
+SYN2025ECE004,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",69.9
+SYN2025MEC005,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",62.4
+SYN2025MEC005,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",40.1
+SYN2025MEC005,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",42.3
+SYN2025ITD006,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",66.7
+SYN2025ITD006,Library Management System,CRUD system with fines and reports.,"Java, MySQL",66.0
+SYN2025ITD006,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",73.6
+SYN2025ITD006,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",80.5
+SYN2025ITD006,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",75.3
+SYN2025AIM003,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",51.0
+SYN2025AIM003,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",71.4
+SYN2025ELE002,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",62.3
+SYN2025ELE002,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",61.9
+SYN2025ELE002,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",67.0
+SYN2025CSE004,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",52.7
+SYN2025CSE004,Library Management System,CRUD system with fines and reports.,"Java, MySQL",35.7
+SYN2025CSE005,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",52.6
+SYN2025ECE005,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",75.9
+SYN2025ECE005,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",76.6
+SYN2025ECE005,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,73.7
+SYN2025CSE006,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",77.1
+SYN2025CSE006,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",44.1
+SYN2025MEC007,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",72.7
+SYN2025MEC007,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",73.6
+SYN2025MEC007,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",72.6
+SYN2025MEC007,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",75.3
+SYN2025DSC002,Library Management System,CRUD system with fines and reports.,"Java, MySQL",48.7
+SYN2025DSC002,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",58.3
+SYN2025DSC002,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",47.4
+SYN2025DSC002,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",57.7
+SYN2025CIV003,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",43.7
+SYN2025CIV003,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",40.1
+SYN2025CSE008,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",50.5
+SYN2025CSE008,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",43.3
+SYN2025CSE008,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",49.6
+SYN2025AIM004,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",32.8
+SYN2025CSE009,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",55.2
+SYN2025CSE009,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",51.7
+SYN2025CSE010,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",76.0
+SYN2025CSE010,Library Management System,CRUD system with fines and reports.,"Java, MySQL",88.3
+SYN2025CSE010,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",87.5
+SYN2025CSE011,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",65.3
+SYN2025CSE011,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",71.4
+SYN2025CSE011,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",70.6
+SYN2025CSE012,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",82.8
+SYN2025CSE012,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",72.7
+SYN2025CSE012,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",87.0
+SYN2025AIM005,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",45.8
+SYN2025CSE013,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",44.1
+SYN2025CSE013,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",58.9
+SYN2025ECE006,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",64.3
+SYN2025ECE006,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",73.0
+SYN2025ECE006,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",72.7
+SYN2025ECE006,Smart Irrigation Controller,Sensor-driven irrigation prototype.,"Arduino, C++, Sensors",76.4
+SYN2025ELE003,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",79.1
+SYN2025ELE003,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",63.7
+SYN2025ELE003,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,58.4
+SYN2025ELE003,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",59.2
+SYN2025ELE003,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",64.4
+SYN2025DSC003,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",66.8
+SYN2025DSC003,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",64.4
+SYN2025DSC003,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",81.5
+SYN2025DSC003,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",83.1
+SYN2025DSC003,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",59.8
+SYN2025DSC004,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",68.2
+SYN2025DSC004,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",43.5
+SYN2025ITD007,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",69.6
+SYN2025MEC008,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",56.3
+SYN2025MEC008,Home Energy Monitor,Measures and logs household power usage.,"Microcontroller, Python",36.3
+SYN2025MEC009,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,65.1
+SYN2025MEC009,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",57.9
+SYN2025MEC009,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",71.1
+SYN2025CSE014,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",79.5
+SYN2025CSE014,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",78.5
+SYN2025AIM006,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",43.1
+SYN2025AIM006,Library Management System,CRUD system with fines and reports.,"Java, MySQL",53.4
+SYN2025AIM006,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",43.3
+SYN2025AIM007,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",54.5
+SYN2025AIM007,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",60.9
+SYN2025AIM008,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",98.0
+SYN2025ECE007,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",66.2
+SYN2025ECE007,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",55.7
+SYN2025ITD008,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",61.6
+SYN2025ITD008,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",58.7
+SYN2025CSE015,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",71.4
+SYN2025CSE015,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",82.3
+SYN2025CSE015,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",67.0
+SYN2025DSC005,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",67.8
+SYN2025DSC005,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",43.6
+SYN2025DSC005,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",49.9
+SYN2025DSC005,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",44.8
+SYN2025ITD009,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",69.5
+SYN2025ITD009,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",51.5
+SYN2025ITD009,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",49.8
+SYN2025CSE016,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",60.4
+SYN2025CSE016,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",53.4
+SYN2025CSE016,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",51.8
+SYN2025MEC010,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",74.3
+SYN2025CSE017,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",73.0
+SYN2025CSE017,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",71.1
+SYN2025CSE017,Library Management System,CRUD system with fines and reports.,"Java, MySQL",53.7
+SYN2025CSE017,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",77.0
+SYN2025CIV004,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",49.7
+SYN2025CSE018,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",33.1
+SYN2025MEC011,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",75.4
+SYN2025MEC011,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",49.2
+SYN2025MEC011,Smart Irrigation Controller,Sensor-driven irrigation prototype.,"Arduino, C++, Sensors",60.7
+SYN2025MEC011,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",62.8
+SYN2025CIV005,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",30.6
+SYN2025CIV005,Smart Irrigation Controller,Sensor-driven irrigation prototype.,"Arduino, C++, Sensors",27.4
+SYN2025CIV006,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",43.4
+SYN2025MEC012,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",63.0
+SYN2025ELE004,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",50.4
+SYN2025ECE008,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",40.2
+SYN2025ELE005,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",54.7
+SYN2025ELE005,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",70.0
+SYN2025ELE005,Smart Irrigation Controller,Sensor-driven irrigation prototype.,"Arduino, C++, Sensors",61.3
+SYN2025CSE019,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",89.3
+SYN2025CSE019,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",82.6
+SYN2025CSE019,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",97.6
+SYN2025ITD010,Library Management System,CRUD system with fines and reports.,"Java, MySQL",51.9
+SYN2025ITD010,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",59.5
+SYN2025ITD010,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",66.4
+SYN2025ITD011,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",67.5
+SYN2025ITD011,Library Management System,CRUD system with fines and reports.,"Java, MySQL",82.0
+SYN2025ITD011,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",81.1
+SYN2025ITD011,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",98.0
+SYN2025MEC013,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",71.3
+SYN2025ITD012,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",63.4
+SYN2025AIM009,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",48.2
+SYN2025AIM009,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",44.6
+SYN2025CSE020,Library Management System,CRUD system with fines and reports.,"Java, MySQL",61.8
+SYN2025CSE020,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",49.5
+SYN2025ITD013,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",59.2
+SYN2025ITD013,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",75.9
+SYN2025ITD014,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",73.4
+SYN2025ITD014,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",52.8
+SYN2025ITD014,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",60.3
+SYN2025ITD014,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",52.3
+SYN2025AIM010,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",53.3
+SYN2025DSC007,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",59.1
+SYN2025DSC009,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",46.6
+SYN2025DSC009,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",87.8
+SYN2025DSC009,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",54.7
+SYN2025DSC009,Library Management System,CRUD system with fines and reports.,"Java, MySQL",59.1
+SYN2025DSC010,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",34.4
+SYN2025DSC010,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",32.2
+SYN2025ELE006,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",73.2
+SYN2025ELE006,Home Energy Monitor,Measures and logs household power usage.,"Microcontroller, Python",58.2
+SYN2025AIM011,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",53.3
+SYN2025AIM011,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",55.5
+SYN2025AIM011,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",51.5
+SYN2025CIV007,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",74.0
+SYN2025CIV007,Home Energy Monitor,Measures and logs household power usage.,"Microcontroller, Python",61.1
+SYN2025CIV007,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",64.6
+SYN2025CIV007,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",41.2
+SYN2025CIV008,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",80.5
+SYN2025CIV008,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,74.0
+SYN2025DSC011,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",45.0
+SYN2025DSC011,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",55.2
+SYN2025ITD016,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",68.7
+SYN2025ITD016,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",75.9
+SYN2025ITD016,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",73.0
+SYN2025MEC014,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",58.9
+SYN2025MEC014,Smart Irrigation Controller,Sensor-driven irrigation prototype.,"Arduino, C++, Sensors",79.2
+SYN2025MEC014,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",65.2
+SYN2025MEC014,Home Energy Monitor,Measures and logs household power usage.,"Microcontroller, Python",81.7
+SYN2025ECE010,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",38.8
+SYN2025MEC015,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",72.6
+SYN2025MEC015,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",68.1
+SYN2025MEC015,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",68.8
+SYN2025ITD017,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",55.8
+SYN2025ITD017,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",61.5
+SYN2025ITD017,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",50.5
+SYN2025ECE011,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",47.9
+SYN2025ECE011,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",63.6
+SYN2025ECE011,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",46.3
+SYN2025AIM012,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",45.7
+SYN2025AIM012,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",56.9
+SYN2025AIM013,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",62.7
+SYN2025AIM013,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",54.7
+SYN2025AIM013,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",47.0
+SYN2025ELE008,Smart Irrigation Controller,Sensor-driven irrigation prototype.,"Arduino, C++, Sensors",59.1
+SYN2025ELE008,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",57.4
+SYN2025ELE008,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,71.7
+SYN2025ECE012,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",58.6
+SYN2025ECE012,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,53.2
+SYN2025CSE022,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",61.3
+SYN2025CSE022,Library Management System,CRUD system with fines and reports.,"Java, MySQL",63.6
+SYN2025CSE022,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",67.1
+SYN2025CSE022,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",71.4
+SYN2025ELE009,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",64.2
+SYN2025ELE009,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",71.8
+SYN2025ELE009,Home Energy Monitor,Measures and logs household power usage.,"Microcontroller, Python",76.9
+SYN2025ELE009,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",72.2
+SYN2025CSE023,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",53.2
+SYN2025CSE023,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",77.9
+SYN2025CSE023,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",60.0
+SYN2025CIV009,Smart Irrigation Controller,Sensor-driven irrigation prototype.,"Arduino, C++, Sensors",85.7
+SYN2025CIV009,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",61.1
+SYN2026CSE001,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",25.9
+SYN2026CIV001,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",67.8
+SYN2026CIV001,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",65.8
+SYN2026MEC001,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",43.5
+SYN2026MEC001,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",22.0
+SYN2026ECE001,Home Energy Monitor,Measures and logs household power usage.,"Microcontroller, Python",35.8
+SYN2026ECE001,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",52.2
+SYN2026ECE001,Smart Irrigation Controller,Sensor-driven irrigation prototype.,"Arduino, C++, Sensors",62.2
+SYN2026ELE001,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,88.3
+SYN2026ELE001,Home Energy Monitor,Measures and logs household power usage.,"Microcontroller, Python",71.4
+SYN2026ELE001,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",88.0
+SYN2026ELE001,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",61.9
+SYN2026ELE001,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",77.9
+SYN2026MEC002,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,46.9
+SYN2026MEC002,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",42.6
+SYN2026AIM001,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",62.4
+SYN2026AIM001,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",86.1
+SYN2026AIM001,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",74.8
+SYN2026ECE002,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",45.0
+SYN2026ECE002,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",61.4
+SYN2026ECE002,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",60.1
+SYN2026ECE002,Smart Irrigation Controller,Sensor-driven irrigation prototype.,"Arduino, C++, Sensors",53.5
+SYN2026CSE002,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",52.8
+SYN2026AIM002,Library Management System,CRUD system with fines and reports.,"Java, MySQL",42.6
+SYN2026ECE004,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",82.6
+SYN2026ECE004,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",81.2
+SYN2026ECE005,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",70.6
+SYN2026ITD001,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",64.2
+SYN2026ITD002,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",48.8
+SYN2026ITD002,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",60.3
+SYN2026MEC003,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",75.3
+SYN2026MEC003,Home Energy Monitor,Measures and logs household power usage.,"Microcontroller, Python",72.4
+SYN2026MEC003,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",74.8
+SYN2026MEC003,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",78.8
+SYN2026ITD003,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",64.4
+SYN2026ITD003,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",60.9
+SYN2026ITD003,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",44.5
+SYN2026ECE006,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",49.0
+SYN2026CIV003,Home Energy Monitor,Measures and logs household power usage.,"Microcontroller, Python",63.0
+SYN2026CIV003,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",57.3
+SYN2026CIV003,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,57.0
+SYN2026CIV003,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",59.0
+SYN2026CSE003,Library Management System,CRUD system with fines and reports.,"Java, MySQL",68.6
+SYN2026CSE003,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",73.0
+SYN2026CSE003,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",67.2
+SYN2026CSE003,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",83.0
+SYN2026CSE004,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",56.1
+SYN2026CSE005,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",55.4
+SYN2026CSE005,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",41.5
+SYN2026ECE007,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",68.0
+SYN2026ECE007,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",70.8
+SYN2026ITD004,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",48.0
+SYN2026ITD004,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",76.6
+SYN2026ECE008,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",68.5
+SYN2026ECE008,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",92.8
+SYN2026ECE008,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",83.3
+SYN2026ECE008,Smart Irrigation Controller,Sensor-driven irrigation prototype.,"Arduino, C++, Sensors",69.0
+SYN2026ECE008,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",78.3
+SYN2026DSC001,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",67.9
+SYN2026DSC001,Library Management System,CRUD system with fines and reports.,"Java, MySQL",71.1
+SYN2026DSC001,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",62.1
+SYN2026DSC001,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",57.9
+SYN2026MEC004,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",43.9
+SYN2026ELE004,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",58.3
+SYN2026AIM003,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",60.0
+SYN2026AIM003,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",60.1
+SYN2026DSC002,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",46.6
+SYN2026DSC002,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",68.4
+SYN2026DSC002,Library Management System,CRUD system with fines and reports.,"Java, MySQL",43.8
+SYN2026DSC002,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",42.0
+SYN2026DSC003,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",52.1
+SYN2026DSC003,Library Management System,CRUD system with fines and reports.,"Java, MySQL",49.2
+SYN2026CSE006,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",59.4
+SYN2026CSE006,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",60.0
+SYN2026CIV004,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",56.0
+SYN2026CIV004,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",72.3
+SYN2026ITD005,Library Management System,CRUD system with fines and reports.,"Java, MySQL",63.7
+SYN2026DSC004,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",60.8
+SYN2026DSC004,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",66.5
+SYN2026ELE005,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",35.0
+SYN2026ECE009,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",48.4
+SYN2026CIV005,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",75.7
+SYN2026CIV005,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",82.6
+SYN2026CIV005,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",83.3
+SYN2026ITD006,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",60.0
+SYN2026ITD006,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",48.5
+SYN2026CIV006,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",59.4
+SYN2026CIV006,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",43.9
+SYN2026CIV006,Smart Irrigation Controller,Sensor-driven irrigation prototype.,"Arduino, C++, Sensors",60.4
+SYN2026CIV006,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",61.6
+SYN2026CIV006,Home Energy Monitor,Measures and logs household power usage.,"Microcontroller, Python",67.2
+SYN2026ELE007,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",43.6
+SYN2026CIV007,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",92.4
+SYN2026CIV007,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",76.6
+SYN2026CIV007,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",98.0
+SYN2026CIV007,Home Energy Monitor,Measures and logs household power usage.,"Microcontroller, Python",74.0
+SYN2026CIV007,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",91.4
+SYN2026CSE008,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",67.3
+SYN2026CSE008,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",78.8
+SYN2026MEC005,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,56.5
+SYN2026MEC005,Home Energy Monitor,Measures and logs household power usage.,"Microcontroller, Python",42.1
+SYN2026MEC005,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",49.7
+SYN2026MEC005,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",50.4
+SYN2026ECE010,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",63.6
+SYN2026ECE010,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",76.9
+SYN2026ECE010,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,82.5
+SYN2026ECE010,Smart Irrigation Controller,Sensor-driven irrigation prototype.,"Arduino, C++, Sensors",72.4
+SYN2026CSE009,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",74.3
+SYN2026CSE009,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",58.5
+SYN2026ECE011,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",72.4
+SYN2026ECE011,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",50.9
+SYN2026ELE008,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",56.1
+SYN2026ELE008,Smart Irrigation Controller,Sensor-driven irrigation prototype.,"Arduino, C++, Sensors",72.7
+SYN2026ELE008,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,52.3
+SYN2026CSE010,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",46.8
+SYN2026ITD007,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",45.9
+SYN2026ITD007,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",64.1
+SYN2026MEC006,Home Energy Monitor,Measures and logs household power usage.,"Microcontroller, Python",41.2
+SYN2026AIM004,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",68.5
+SYN2026AIM004,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",67.5
+SYN2026AIM004,Library Management System,CRUD system with fines and reports.,"Java, MySQL",46.3
+SYN2026ITD008,Library Management System,CRUD system with fines and reports.,"Java, MySQL",47.5
+SYN2026ITD009,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",62.7
+SYN2026ITD009,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",48.0
+SYN2026DSC006,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",45.3
+SYN2026CIV008,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",28.6
+SYN2026CIV008,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,33.9
+SYN2026ELE009,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",75.9
+SYN2026ELE009,Smart Irrigation Controller,Sensor-driven irrigation prototype.,"Arduino, C++, Sensors",82.1
+SYN2026ELE009,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",74.2
+SYN2026ELE009,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",70.2
+SYN2026ELE009,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,77.1
+SYN2026CSE011,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",90.6
+SYN2026CSE011,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",92.6
+SYN2026CSE011,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",80.4
+SYN2026CSE012,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",42.3
+SYN2026CIV010,Home Energy Monitor,Measures and logs household power usage.,"Microcontroller, Python",55.4
+SYN2026ECE013,Home Energy Monitor,Measures and logs household power usage.,"Microcontroller, Python",48.8
+SYN2026CSE013,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",49.7
+SYN2026MEC009,Smart Irrigation Controller,Sensor-driven irrigation prototype.,"Arduino, C++, Sensors",25.8
+SYN2026MEC009,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",45.8
+SYN2026CSE014,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",80.2
+SYN2026CSE014,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",65.8
+SYN2026AIM006,Chat Application,Real-time chat with rooms and presence.,"Node.js, WebSocket, React",72.4
+SYN2026AIM006,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",61.6
+SYN2026AIM006,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",84.3
+SYN2026AIM006,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",66.8
+SYN2026CSE015,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",71.0
+SYN2026CSE015,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",85.3
+SYN2026CSE015,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",57.6
+SYN2026ELE010,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,54.3
+SYN2026ELE010,Home Energy Monitor,Measures and logs household power usage.,"Microcontroller, Python",58.0
+SYN2026AIM007,Library Management System,CRUD system with fines and reports.,"Java, MySQL",56.9
+SYN2026CIV011,Home Energy Monitor,Measures and logs household power usage.,"Microcontroller, Python",82.3
+SYN2026CIV011,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,61.9
+SYN2026ECE014,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",76.6
+SYN2026ECE014,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",69.9
+SYN2026CSE016,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",76.6
+SYN2026CSE016,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",62.6
+SYN2026CSE016,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",50.8
+SYN2026CSE017,Library Management System,CRUD system with fines and reports.,"Java, MySQL",50.6
+SYN2026CSE017,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",51.9
+SYN2026CSE017,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",56.8
+SYN2026CSE018,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",59.5
+SYN2026CSE018,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",43.1
+SYN2026CSE018,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",51.3
+SYN2026ECE015,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",64.1
+SYN2026ECE015,Home Energy Monitor,Measures and logs household power usage.,"Microcontroller, Python",49.5
+SYN2026MEC010,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,69.7
+SYN2026MEC010,Smart Irrigation Controller,Sensor-driven irrigation prototype.,"Arduino, C++, Sensors",85.0
+SYN2026MEC010,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",77.7
+SYN2026AIM008,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",12.6
+SYN2026MEC011,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",66.4
+SYN2026MEC011,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",74.6
+SYN2026MEC011,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",74.3
+SYN2026MEC011,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,56.6
+SYN2026CSE019,Portfolio Website,Responsive personal portfolio with CI deployment.,"HTML, CSS, JavaScript",59.5
+SYN2026CSE019,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",39.2
+SYN2026CSE019,Library Management System,CRUD system with fines and reports.,"Java, MySQL",71.8
+SYN2026MEC012,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",61.4
+SYN2026MEC012,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",53.1
+SYN2026CIV012,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,59.3
+SYN2026ELE011,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",91.0
+SYN2026ELE011,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,75.2
+SYN2026ELE012,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",60.3
+SYN2026ELE012,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",44.4
+SYN2026ELE012,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,27.3
+SYN2026MEC013,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,61.0
+SYN2026AIM009,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",58.1
+SYN2026CSE021,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",66.8
+SYN2026CSE021,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",47.0
+SYN2026CSE021,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",63.1
+SYN2026ITD010,Library Management System,CRUD system with fines and reports.,"Java, MySQL",68.9
+SYN2026ELE013,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",58.7
+SYN2026ELE013,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",68.1
+SYN2026ECE016,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",62.8
+SYN2026ECE016,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",55.7
+SYN2026ECE016,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",88.8
+SYN2026CSE022,Task Scheduler Service,Cron-like job scheduler in a container.,"Python, Docker",57.6
+SYN2026CSE022,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",66.6
+SYN2026ELE014,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,72.8
+SYN2026ELE014,Expense Tracker API,REST API with auth and analytics for personal expenses.,"FastAPI, SQLAlchemy",53.4
+SYN2026ELE014,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",72.8
+SYN2026AIM010,Sales Dashboard,Interactive BI dashboard for retail sales data.,"Python, Pandas, Plotly",55.7
+SYN2026AIM010,Image Classifier,CNN trained on a small image dataset.,"Python, PyTorch",66.8
+SYN2026ELE015,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",70.4
+SYN2026ELE015,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",88.2
+SYN2026ELE015,Campus Event Manager,Web app to schedule and RSVP campus events.,"React, Node.js, PostgreSQL",73.7
+SYN2026ELE015,Water Quality Study,Statistical analysis of local water samples.,"Statistics, Python",87.2
+SYN2026CIV013,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,62.7
+SYN2026CIV013,Bridge Load Analysis,Static load analysis of a truss bridge.,"AutoCAD, MATLAB",55.3
+SYN2026ECE017,Solar Tracker,Single-axis solar tracking system.,"Embedded C, MATLAB",23.4
+SYN2026ECE017,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,31.1
+SYN2026ECE018,Sentiment Analyzer,Classifies product reviews with classical ML.,"Python, scikit-learn",27.3
+SYN2026ECE018,Gear Box Design,3D design and simulation of a two-stage gearbox.,SolidWorks,46.7

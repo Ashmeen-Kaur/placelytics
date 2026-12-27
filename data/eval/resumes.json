@@ -1,0 +1,11 @@
+{
+ "_note": "Synthetic resumes authored for evaluation. Ground-truth skill lists were assigned by the author by reading each text. No real resumes are used.",
+ "resumes": [
+  {"id": "r1", "text": "Ravi Kumar\ngithub.com/ravik\nEDUCATION\nB.Tech Computer Science, Example Institute, CGPA 8.1\nSKILLS\nPython, Java, MySQL, Git, Docker\nPROJECTS\n- Library system in Java with MySQL database and Git workflow\n- Price tracker in Python scraping product pages\nCERTIFICATIONS\n- Docker Foundations, Example Academy\nEXPERIENCE\n- Intern: wrote Python scripts to automate monthly reports", "skills": ["Python", "Java", "SQL", "Git", "Docker"]},
+  {"id": "r2", "text": "Meera Nair\nEDUCATION\nB.Tech Information Technology, Sample College\nSKILLS\nJavaScript, React, Node.js, HTML, CSS, GitHub\nPROJECTS\n- Portfolio website built with React and Node.js\n- Quiz app using JavaScript\nEXPERIENCE\n- Frontend intern: built React components", "skills": ["JavaScript", "React", "Node.js", "Git"]},
+  {"id": "r3", "text": "Arjun Das\nSUMMARY\nAIML student interested in data work\nSKILLS\nPython, Machine Learning, Statistics, Pandas, Matplotlib\nPROJECTS\n- Churn prediction with scikit-learn and Pandas\n- Dashboard using Matplotlib\nCERTIFICATIONS\n- Machine Learning Specialization", "skills": ["Python", "Machine Learning", "Statistics", "Data Analysis", "Data Visualization"]},
+  {"id": "r4", "text": "Sana Khan\nEDUCATION\nB.Tech Mechanical Engineering\nSKILLS\nAutoCAD, SolidWorks, MATLAB, teamwork\nPROJECTS\n- Gearbox design in SolidWorks with stress simulation in MATLAB\nEXPERIENCE\n- Intern at a workshop: prepared AutoCAD drawings", "skills": ["AutoCAD", "SolidWorks", "MATLAB", "Teamwork"]},
+  {"id": "r5", "text": "Dev Patel\nEDUCATION\nB.Tech ECE\nSKILLS\nC++, Embedded C, Arduino, Circuit Design, Python\nPROJECTS\n- Smart irrigation controller using Arduino and embedded C\n- Signal filter simulation in Python", "skills": ["C++", "Embedded Systems", "Circuit Design", "Python"]},
+  {"id": "r6", "text": "Nina Roy\nEDUCATION\nB.Tech Computer Science\nSKILLS\nProblem solving, DBMS, Operating Systems, Computer Networks, SQL, AWS\nPROJECTS\n- Hostel allocation system using PostgreSQL\nCERTIFICATIONS\n- AWS Cloud Practitioner (Amazon Web Services)", "skills": ["Problem Solving", "DBMS", "Operating Systems", "Computer Networks", "SQL", "AWS"]}
+ ]
+}

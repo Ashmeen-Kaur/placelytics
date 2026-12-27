@@ -1,0 +1,308 @@
+{
+  "generated": "2026-10-22 19:50 UTC",
+  "python": "3.12.3",
+  "models": {
+    "seeds": [
+      11,
+      22,
+      33,
+      44,
+      55
+    ],
+    "test_metrics_mean_std": {
+      "baseline": {
+        "accuracy": {
+          "mean": 0.53,
+          "std": 0.0
+        },
+        "precision": {
+          "mean": 0.53,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "f1": {
+          "mean": 0.693,
+          "std": 0.0
+        },
+        "roc_auc": {
+          "mean": 0.5,
+          "std": 0.0
+        }
+      },
+      "logistic_regression": {
+        "accuracy": {
+          "mean": 0.739,
+          "std": 0.031
+        },
+        "precision": {
+          "mean": 0.755,
+          "std": 0.017
+        },
+        "recall": {
+          "mean": 0.754,
+          "std": 0.078
+        },
+        "f1": {
+          "mean": 0.752,
+          "std": 0.044
+        },
+        "roc_auc": {
+          "mean": 0.822,
+          "std": 0.048
+        }
+      },
+      "random_forest": {
+        "accuracy": {
+          "mean": 0.745,
+          "std": 0.074
+        },
+        "precision": {
+          "mean": 0.761,
+          "std": 0.059
+        },
+        "recall": {
+          "mean": 0.754,
+          "std": 0.093
+        },
+        "f1": {
+          "mean": 0.757,
+          "std": 0.075
+        },
+        "roc_auc": {
+          "mean": 0.813,
+          "std": 0.064
+        }
+      }
+    },
+    "selected_per_seed": [
+      "logistic_regression",
+      "logistic_regression",
+      "logistic_regression",
+      "logistic_regression",
+      "logistic_regression"
+    ],
+    "test_rows_per_seed": 66
+  },
+  "readiness_vs_ml": {
+    "test_rows": 66,
+    "model": "logistic_regression",
+    "readiness_score_auc_for_outcome": 0.893,
+    "ml_probability_auc_for_outcome": 0.898,
+    "spearman_readiness_vs_probability": 0.949,
+    "error_analysis": {
+      "false_negatives": 3,
+      "false_positives": 7,
+      "false_negatives_differ_from_true_positives_on": [
+        {
+          "feature": "dsa_score",
+          "standardised_diff": -1.67
+        },
+        {
+          "feature": "recent_assessment_average",
+          "standardised_diff": -1.39
+        },
+        {
+          "feature": "assessment_average",
+          "standardised_diff": -1.33
+        }
+      ],
+      "false_positives_differ_from_true_negatives_on": [
+        {
+          "feature": "mock_interview_score",
+          "standardised_diff": 1.55
+        },
+        {
+          "feature": "python_score",
+          "standardised_diff": 1.53
+        },
+        {
+          "feature": "recent_assessment_average",
+          "standardised_diff": 1.52
+        }
+      ]
+    },
+    "note": "Readiness is rule-based and never saw outcomes; the ML probability is learned from them. Test split overlaps neither model training rows."
+  },
+  "recommendations": {
+    "profiles": 200,
+    "protocol": "Each synthetic profile has exactly one injected weak skill (proficiency 15-45 vs target 80); others are near target.",
+    "injected_skill_ranked_first": 1.0,
+    "injected_skill_in_top3": 1.0,
+    "random_baseline_top3": 0.375,
+    "spearman_gap_vs_priority": 1.0
+  },
+  "resume": {
+    "resumes": 6,
+    "skill_precision": 1.0,
+    "skill_recall": 1.0,
+    "skill_f1": 1.0,
+    "per_resume_errors": [
+      {
+        "id": "r1",
+        "missed": [],
+        "extra": []
+      },
+      {
+        "id": "r2",
+        "missed": [],
+        "extra": []
+      },
+      {
+        "id": "r3",
+        "missed": [],
+        "extra": []
+      },
+      {
+        "id": "r4",
+        "missed": [],
+        "extra": []
+      },
+      {
+        "id": "r5",
+        "missed": [],
+        "extra": []
+      },
+      {
+        "id": "r6",
+        "missed": [],
+        "extra": []
+      }
+    ],
+    "pdf_roundtrip_identical_skill_sets": "6/6",
+    "limitations": "Keyword/alias matching only; recall depends on the alias list; scanned PDFs return no text (no OCR)."
+  },
+  "retrieval": {
+    "questions": 12,
+    "documents": 8,
+    "chunks": 8,
+    "hit_at_1": 1.0,
+    "hit_at_3": 1.0,
+    "mrr": 1.0,
+    "retrieval": "TF-IDF (1-2 grams) cosine; no neural embeddings",
+    "misses": [],
+    "caveat": "Small synthetic corpus and questions written by the project author; results show the harness works, not general retrieval quality."
+  },
+  "interventions": {
+    "data": "SYNTHETIC (generator effect sizes: SQL +9, DSA +7, Python +11, Communication +1.5, Mock +4, ML -0.5, scaled by attendance)",
+    "interventions": [
+      {
+        "intervention": "SQL Bootcamp",
+        "skill": "SQL",
+        "participants": 40,
+        "paired": 40,
+        "mean_pre": 66.86,
+        "mean_post": 74.65,
+        "mean_change_pp": 7.79,
+        "ci95": [
+          6.34,
+          9.24
+        ],
+        "improved": 38,
+        "stable": 1,
+        "declined": 1,
+        "comparison_n": 23,
+        "comparison_mean_change_pp": -1.33
+      },
+      {
+        "intervention": "DSA Intensive",
+        "skill": "DSA",
+        "participants": 40,
+        "paired": 40,
+        "mean_pre": 61.58,
+        "mean_post": 67.69,
+        "mean_change_pp": 6.1,
+        "ci95": [
+          4.23,
+          7.98
+        ],
+        "improved": 30,
+        "stable": 7,
+        "declined": 3,
+        "comparison_n": 25,
+        "comparison_mean_change_pp": 2.14
+      },
+      {
+        "intervention": "Python for Core Branches",
+        "skill": "PYTHON",
+        "participants": 30,
+        "paired": 30,
+        "mean_pre": 54.95,
+        "mean_post": 63.5,
+        "mean_change_pp": 8.55,
+        "ci95": [
+          6.64,
+          10.46
+        ],
+        "improved": 28,
+        "stable": 2,
+        "declined": 0,
+        "comparison_n": 27,
+        "comparison_mean_change_pp": 1.42
+      },
+      {
+        "intervention": "Communication Workshop",
+        "skill": "COMMUNICATION",
+        "participants": 35,
+        "paired": 35,
+        "mean_pre": 57.63,
+        "mean_post": 58.59,
+        "mean_change_pp": 0.97,
+        "ci95": [
+          -0.71,
+          2.65
+        ],
+        "improved": 15,
+        "stable": 11,
+        "declined": 9,
+        "comparison_n": 25,
+        "comparison_mean_change_pp": 1.68
+      },
+      {
+        "intervention": "Mock Interview Clinic",
+        "skill": "MOCK_INTERVIEW",
+        "participants": 35,
+        "paired": 35,
+        "mean_pre": 53.55,
+        "mean_post": 57.22,
+        "mean_change_pp": 3.67,
+        "ci95": [
+          2.16,
+          5.19
+        ],
+        "improved": 25,
+        "stable": 4,
+        "declined": 6,
+        "comparison_n": 25,
+        "comparison_mean_change_pp": 0.23
+      },
+      {
+        "intervention": "ML Foundations Lab",
+        "skill": "MACHINE_LEARNING",
+        "participants": 25,
+        "paired": 25,
+        "mean_pre": 65.6,
+        "mean_post": 64.86,
+        "mean_change_pp": -0.74,
+        "ci95": [
+          -2.99,
+          1.51
+        ],
+        "improved": 6,
+        "stable": 8,
+        "declined": 11,
+        "comparison_n": 5,
+        "comparison_mean_change_pp": -0.78
+      }
+    ],
+    "note": "Pre/post differences describe observed change among participants. They do not show that the training caused the change; that needs a comparison group or a designed study."
+  },
+  "pending": [
+    "End-to-end API workflow tests (need FastAPI/SQLAlchemy installed): written in backend/tests but not executed in the build sandbox.",
+    "LLM answer quality / faithfulness: requires a configured provider key; harness not run.",
+    "Neural-embedding retrieval comparison: not implemented (TF-IDF only).",
+    "Evaluation on real anonymised placement data: no such dataset available."
+  ]
+}

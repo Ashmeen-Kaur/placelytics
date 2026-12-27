@@ -1,0 +1,9 @@
+student_id,name,department,batch,semester,cgpa,resume_score,email
+DEMO2027CSE001,Aarav Malhotra,CSE,2027,7,9.1,88,aarav.demo@placelytics.demo
+DEMO2027AIM002,Ishita Kapoor,AIML,2027,7,8.6,81,ishita.demo@placelytics.demo
+DEMO2027ITD003,Kabir Sethi,IT,2027,7,7.8,72,
+DEMO2027DSC004,Meher Gill,Data Science,2027,7,8.2,76,
+DEMO2027ECE005,Rohan Thakur,ECE,2027,7,7.1,64,
+DEMO2027CSE006,Tanya Bansal,CSE,2027,7,6.6,55,
+DEMO2027MEC007,Harjot Singh,Mechanical,2027,7,7.4,60,
+DEMO2027ITD008,Sana Mirza,IT,2027,7,6.2,0,

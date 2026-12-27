@@ -1,0 +1,7 @@
+student_id,name,department,batch,semester,cgpa
+BAD001,Valid Person,CSE,2027,6,8.0
+BAD002,Cgpa Too High,IT,2027,6,11.5
+BAD001,Duplicate Id,CSE,2027,6,7.0
+BAD004,Batch Not A Number,CSE,twenty,6,7.0
+BAD005,,ECE,2027,6,7.0
+SYN2027CSE001,Already In Database,CSE,2027,6,7.0

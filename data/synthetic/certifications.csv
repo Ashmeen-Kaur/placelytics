@@ -1,0 +1,767 @@
+student_id,name,issuer,issue_date
+SYN2027ELE001,SQL Fundamentals,Udemy,2025-06-18
+SYN2027ELE001,Java Programming,Oracle,2024-11-16
+SYN2027ELE001,Data Structures Bootcamp,NPTEL,2025-09-16
+SYN2027ITD001,Python for Everybody,Coursera,2025-07-21
+SYN2027ITD001,AutoCAD Essentials,Autodesk,2025-10-22
+SYN2027ELE002,Git & GitHub,Coursera,2025-08-01
+SYN2027ELE002,Azure Fundamentals,Microsoft,2025-04-11
+SYN2027ELE002,Project Management Basics,Google,2025-03-20
+SYN2027CSE001,AutoCAD Essentials,Autodesk,2025-12-28
+SYN2027CSE001,Python for Everybody,Coursera,2025-05-01
+SYN2027CSE001,Embedded Systems Basics,NPTEL,2025-02-25
+SYN2027CIV001,Azure Fundamentals,Microsoft,2025-11-15
+SYN2027ELE003,SQL Fundamentals,Udemy,2026-03-07
+SYN2027CSE002,Java Programming,Oracle,2025-08-03
+SYN2027CSE002,Project Management Basics,Google,2025-10-26
+SYN2027DSC001,Java Programming,Oracle,2025-08-12
+SYN2027DSC001,Machine Learning Specialization,Coursera,2024-08-25
+SYN2027CIV002,AWS Cloud Practitioner,Amazon Web Services,2025-07-17
+SYN2027CIV002,Azure Fundamentals,Microsoft,2025-10-14
+SYN2027CIV002,AutoCAD Essentials,Autodesk,2025-12-05
+SYN2027CIV002,SQL Fundamentals,Udemy,2024-09-16
+SYN2027CIV002,Embedded Systems Basics,NPTEL,2025-04-17
+SYN2027ITD003,SQL Fundamentals,Udemy,2026-02-21
+SYN2027AIM001,Java Programming,Oracle,2025-10-11
+SYN2027ECE002,Machine Learning Specialization,Coursera,2026-01-07
+SYN2027ECE002,AWS Cloud Practitioner,Amazon Web Services,2026-02-07
+SYN2027ECE002,Data Structures Bootcamp,NPTEL,2026-01-02
+SYN2027CSE003,AWS Cloud Practitioner,Amazon Web Services,2025-01-28
+SYN2027MEC003,AWS Cloud Practitioner,Amazon Web Services,2024-11-14
+SYN2027MEC003,Project Management Basics,Google,2025-09-08
+SYN2027ELE005,Python for Everybody,Coursera,2025-10-15
+SYN2027ELE005,Project Management Basics,Google,2025-03-29
+SYN2027ELE005,Java Programming,Oracle,2025-02-02
+SYN2027ELE005,SQL Fundamentals,Udemy,2024-11-01
+SYN2027DSC002,Machine Learning Specialization,Coursera,2024-10-29
+SYN2027DSC002,AWS Cloud Practitioner,Amazon Web Services,2026-01-02
+SYN2027CIV003,Project Management Basics,Google,2025-02-24
+SYN2027CIV003,Embedded Systems Basics,NPTEL,2025-07-08
+SYN2027CIV003,Communication Skills,NPTEL,2025-11-23
+SYN2027MEC004,Machine Learning Specialization,Coursera,2025-10-18
+SYN2027MEC004,Communication Skills,NPTEL,2025-01-27
+SYN2027ELE006,Communication Skills,NPTEL,2026-02-11
+SYN2027ELE006,Embedded Systems Basics,NPTEL,2025-08-24
+SYN2027AIM002,Azure Fundamentals,Microsoft,2025-12-10
+SYN2027AIM002,Python for Everybody,Coursera,2026-05-23
+SYN2027AIM002,Embedded Systems Basics,NPTEL,2026-04-16
+SYN2027ITD004,Project Management Basics,Google,2026-05-12
+SYN2027ITD004,Communication Skills,NPTEL,2025-06-25
+SYN2027CSE004,Java Programming,Oracle,2025-01-23
+SYN2027ELE007,Java Programming,Oracle,2024-12-18
+SYN2027ELE008,SQL Fundamentals,Udemy,2024-11-21
+SYN2027ELE008,Project Management Basics,Google,2025-12-15
+SYN2027ELE008,Java Programming,Oracle,2026-02-28
+SYN2027CIV004,Azure Fundamentals,Microsoft,2025-09-01
+SYN2027CIV004,Embedded Systems Basics,NPTEL,2026-03-02
+SYN2027DSC003,Data Structures Bootcamp,NPTEL,2025-09-08
+SYN2027DSC003,Embedded Systems Basics,NPTEL,2025-05-06
+SYN2027ITD005,AWS Cloud Practitioner,Amazon Web Services,2025-07-06
+SYN2027ITD005,Java Programming,Oracle,2025-03-05
+SYN2027ITD005,Embedded Systems Basics,NPTEL,2025-03-02
+SYN2027AIM003,AWS Cloud Practitioner,Amazon Web Services,2025-07-05
+SYN2027AIM003,Data Structures Bootcamp,NPTEL,2024-09-08
+SYN2027AIM003,Java Programming,Oracle,2025-09-07
+SYN2027CSE006,Git & GitHub,Coursera,2025-02-27
+SYN2027CSE006,Java Programming,Oracle,2025-02-24
+SYN2027CSE006,Communication Skills,NPTEL,2026-02-15
+SYN2027ITD006,AutoCAD Essentials,Autodesk,2025-03-28
+SYN2027AIM004,Java Programming,Oracle,2025-03-16
+SYN2027ITD007,Python for Everybody,Coursera,2025-08-04
+SYN2027ELE009,AWS Cloud Practitioner,Amazon Web Services,2026-03-23
+SYN2027ELE009,Embedded Systems Basics,NPTEL,2026-02-04
+SYN2027ELE009,Azure Fundamentals,Microsoft,2025-03-11
+SYN2027DSC005,Data Structures Bootcamp,NPTEL,2026-03-19
+SYN2027MEC006,Git & GitHub,Coursera,2025-08-10
+SYN2027MEC006,Java Programming,Oracle,2024-12-17
+SYN2027MEC006,SQL Fundamentals,Udemy,2026-01-12
+SYN2027MEC006,Embedded Systems Basics,NPTEL,2025-04-13
+SYN2027MEC007,Data Structures Bootcamp,NPTEL,2024-12-15
+SYN2027MEC007,Python for Everybody,Coursera,2025-03-24
+SYN2027MEC007,Machine Learning Specialization,Coursera,2025-05-26
+SYN2027DSC006,Python for Everybody,Coursera,2024-12-28
+SYN2027DSC006,Data Structures Bootcamp,NPTEL,2024-10-15
+SYN2027AIM005,Python for Everybody,Coursera,2024-08-08
+SYN2027AIM005,AWS Cloud Practitioner,Amazon Web Services,2025-02-27
+SYN2027ELE010,Data Structures Bootcamp,NPTEL,2025-10-05
+SYN2027CSE007,Communication Skills,NPTEL,2024-11-14
+SYN2027AIM006,Azure Fundamentals,Microsoft,2024-10-29
+SYN2027AIM006,Python for Everybody,Coursera,2024-10-28
+SYN2027CSE008,AutoCAD Essentials,Autodesk,2026-03-03
+SYN2027CSE008,Project Management Basics,Google,2025-07-23
+SYN2027CSE008,Python for Everybody,Coursera,2026-04-19
+SYN2027ECE005,AutoCAD Essentials,Autodesk,2025-10-28
+SYN2027ECE006,Azure Fundamentals,Microsoft,2026-04-29
+SYN2027ECE006,Data Structures Bootcamp,NPTEL,2025-10-03
+SYN2027CSE010,AutoCAD Essentials,Autodesk,2025-06-14
+SYN2028ECE001,Communication Skills,NPTEL,2024-10-17
+SYN2028ITD001,Java Programming,Oracle,2024-12-19
+SYN2028ITD001,Project Management Basics,Google,2024-10-22
+SYN2028ITD001,SQL Fundamentals,Udemy,2025-02-05
+SYN2028ITD001,AWS Cloud Practitioner,Amazon Web Services,2024-09-06
+SYN2028ELE001,Git & GitHub,Coursera,2025-03-16
+SYN2028ECE003,Azure Fundamentals,Microsoft,2024-10-15
+SYN2028ECE003,Communication Skills,NPTEL,2025-04-26
+SYN2028ECE003,Project Management Basics,Google,2026-02-20
+SYN2028ECE003,AWS Cloud Practitioner,Amazon Web Services,2024-09-18
+SYN2028ECE004,SQL Fundamentals,Udemy,2025-04-05
+SYN2028ECE004,Machine Learning Specialization,Coursera,2025-04-12
+SYN2028ECE005,Git & GitHub,Coursera,2025-02-14
+SYN2028ECE005,AWS Cloud Practitioner,Amazon Web Services,2025-04-16
+SYN2028DSC001,Azure Fundamentals,Microsoft,2026-02-13
+SYN2028ITD002,Git & GitHub,Coursera,2024-08-11
+SYN2028AIM001,Project Management Basics,Google,2025-11-08
+SYN2028AIM001,AWS Cloud Practitioner,Amazon Web Services,2024-08-06
+SYN2028AIM001,Communication Skills,NPTEL,2025-03-21
+SYN2028AIM001,Java Programming,Oracle,2025-10-22
+SYN2028MEC001,Machine Learning Specialization,Coursera,2025-07-30
+SYN2028MEC001,Python for Everybody,Coursera,2026-03-11
+SYN2028AIM002,SQL Fundamentals,Udemy,2025-01-16
+SYN2028AIM002,Communication Skills,NPTEL,2024-09-27
+SYN2028AIM002,Embedded Systems Basics,NPTEL,2025-02-28
+SYN2028AIM003,Git & GitHub,Coursera,2025-08-11
+SYN2028AIM004,Embedded Systems Basics,NPTEL,2024-09-28
+SYN2028AIM004,Communication Skills,NPTEL,2024-10-30
+SYN2028ECE006,Git & GitHub,Coursera,2025-11-28
+SYN2028ECE006,SQL Fundamentals,Udemy,2026-04-28
+SYN2028ECE006,Embedded Systems Basics,NPTEL,2024-08-21
+SYN2028ECE007,Azure Fundamentals,Microsoft,2025-12-16
+SYN2028ECE007,SQL Fundamentals,Udemy,2025-11-11
+SYN2028ELE002,AWS Cloud Practitioner,Amazon Web Services,2025-08-10
+SYN2028DSC003,Azure Fundamentals,Microsoft,2025-05-13
+SYN2028DSC003,AWS Cloud Practitioner,Amazon Web Services,2025-06-03
+SYN2028DSC003,Git & GitHub,Coursera,2026-03-12
+SYN2028MEC002,Project Management Basics,Google,2024-10-13
+SYN2028ELE003,Python for Everybody,Coursera,2025-02-07
+SYN2028ELE003,Data Structures Bootcamp,NPTEL,2026-03-01
+SYN2028ELE003,Git & GitHub,Coursera,2025-03-29
+SYN2028ITD003,SQL Fundamentals,Udemy,2025-03-26
+SYN2028ITD003,Python for Everybody,Coursera,2025-09-13
+SYN2028ITD003,Azure Fundamentals,Microsoft,2026-03-12
+SYN2028ITD003,AutoCAD Essentials,Autodesk,2025-06-26
+SYN2028ITD003,Communication Skills,NPTEL,2024-10-26
+SYN2028ITD003,Git & GitHub,Coursera,2025-11-02
+SYN2028CSE006,Java Programming,Oracle,2025-03-01
+SYN2028ITD004,SQL Fundamentals,Udemy,2024-10-22
+SYN2028ITD004,Communication Skills,NPTEL,2026-05-11
+SYN2028DSC004,AutoCAD Essentials,Autodesk,2025-01-18
+SYN2028DSC005,Java Programming,Oracle,2025-06-20
+SYN2028ECE009,Project Management Basics,Google,2024-12-21
+SYN2028DSC006,Java Programming,Oracle,2024-10-27
+SYN2028CSE008,Embedded Systems Basics,NPTEL,2026-04-20
+SYN2028CSE008,Communication Skills,NPTEL,2024-08-16
+SYN2028CSE009,Python for Everybody,Coursera,2026-05-28
+SYN2028CSE009,Java Programming,Oracle,2025-09-13
+SYN2028CSE009,AutoCAD Essentials,Autodesk,2024-12-14
+SYN2028CIV001,Python for Everybody,Coursera,2025-01-11
+SYN2028CIV001,Machine Learning Specialization,Coursera,2024-10-16
+SYN2028CIV001,Project Management Basics,Google,2025-07-07
+SYN2028CIV002,Project Management Basics,Google,2025-04-12
+SYN2028CIV002,AutoCAD Essentials,Autodesk,2025-05-04
+SYN2028AIM005,Project Management Basics,Google,2026-01-02
+SYN2028AIM005,Git & GitHub,Coursera,2025-05-12
+SYN2028CIV003,AWS Cloud Practitioner,Amazon Web Services,2025-06-09
+SYN2028CIV003,SQL Fundamentals,Udemy,2026-05-08
+SYN2028CIV003,Azure Fundamentals,Microsoft,2025-07-26
+SYN2028CIV003,Communication Skills,NPTEL,2024-09-12
+SYN2028CIV003,AutoCAD Essentials,Autodesk,2026-02-09
+SYN2028ELE006,AWS Cloud Practitioner,Amazon Web Services,2025-01-21
+SYN2028ELE006,AutoCAD Essentials,Autodesk,2025-04-12
+SYN2028ELE006,Embedded Systems Basics,NPTEL,2025-10-27
+SYN2028ELE006,Python for Everybody,Coursera,2025-08-10
+SYN2028ELE007,SQL Fundamentals,Udemy,2025-07-16
+SYN2028AIM006,Embedded Systems Basics,NPTEL,2025-02-12
+SYN2028CSE010,Git & GitHub,Coursera,2024-11-11
+SYN2028CSE010,AutoCAD Essentials,Autodesk,2026-04-06
+SYN2028CSE010,Machine Learning Specialization,Coursera,2025-07-27
+SYN2028CIV004,Python for Everybody,Coursera,2025-03-21
+SYN2028CIV004,Data Structures Bootcamp,NPTEL,2026-05-02
+SYN2028ITD007,Git & GitHub,Coursera,2026-04-24
+SYN2028ITD007,Machine Learning Specialization,Coursera,2025-05-23
+SYN2028AIM007,SQL Fundamentals,Udemy,2025-01-10
+SYN2028AIM007,AutoCAD Essentials,Autodesk,2026-02-24
+SYN2028DSC007,Communication Skills,NPTEL,2025-01-01
+SYN2028DSC007,Git & GitHub,Coursera,2024-09-23
+SYN2028DSC007,Python for Everybody,Coursera,2025-09-18
+SYN2028DSC007,Data Structures Bootcamp,NPTEL,2025-09-02
+SYN2028MEC003,SQL Fundamentals,Udemy,2026-03-15
+SYN2028MEC003,AWS Cloud Practitioner,Amazon Web Services,2025-12-12
+SYN2028ELE008,AWS Cloud Practitioner,Amazon Web Services,2024-08-24
+SYN2028ELE008,Python for Everybody,Coursera,2024-12-28
+SYN2028ELE008,Java Programming,Oracle,2026-05-17
+SYN2028ELE008,Machine Learning Specialization,Coursera,2026-03-07
+SYN2028ELE008,AutoCAD Essentials,Autodesk,2025-08-14
+SYN2028ELE009,Embedded Systems Basics,NPTEL,2026-05-25
+SYN2028ITD008,Communication Skills,NPTEL,2025-12-19
+SYN2028ITD008,Java Programming,Oracle,2025-05-05
+SYN2028ITD008,Python for Everybody,Coursera,2025-10-01
+SYN2028ITD008,Machine Learning Specialization,Coursera,2025-07-12
+SYN2028ITD008,Git & GitHub,Coursera,2026-02-27
+SYN2028ECE011,Java Programming,Oracle,2025-03-16
+SYN2028ECE011,Git & GitHub,Coursera,2025-07-07
+SYN2028ECE011,Communication Skills,NPTEL,2026-05-06
+SYN2028ECE011,Embedded Systems Basics,NPTEL,2025-05-19
+SYN2024ECE001,Python for Everybody,Coursera,2023-05-05
+SYN2024CSE001,Embedded Systems Basics,NPTEL,2023-02-27
+SYN2024CSE001,AutoCAD Essentials,Autodesk,2022-02-07
+SYN2024ITD001,AutoCAD Essentials,Autodesk,2023-01-23
+SYN2024ITD001,Python for Everybody,Coursera,2022-05-05
+SYN2024ITD001,Azure Fundamentals,Microsoft,2023-05-11
+SYN2024CSE002,Project Management Basics,Google,2022-12-19
+SYN2024CSE002,SQL Fundamentals,Udemy,2023-10-27
+SYN2024CSE002,Machine Learning Specialization,Coursera,2022-08-29
+SYN2024ITD002,Communication Skills,NPTEL,2023-10-24
+SYN2024DSC001,Machine Learning Specialization,Coursera,2022-07-14
+SYN2024CSE003,Machine Learning Specialization,Coursera,2023-05-03
+SYN2024CSE003,Project Management Basics,Google,2022-06-06
+SYN2024CSE004,Embedded Systems Basics,NPTEL,2023-09-08
+SYN2024CSE004,Java Programming,Oracle,2022-06-09
+SYN2024CSE004,AWS Cloud Practitioner,Amazon Web Services,2023-01-08
+SYN2024ECE003,Git & GitHub,Coursera,2023-11-01
+SYN2024ECE003,AutoCAD Essentials,Autodesk,2023-07-21
+SYN2024ECE003,Communication Skills,NPTEL,2023-08-10
+SYN2024ECE003,Java Programming,Oracle,2023-04-05
+SYN2024CIV001,Python for Everybody,Coursera,2023-04-18
+SYN2024DSC002,AWS Cloud Practitioner,Amazon Web Services,2022-09-09
+SYN2024DSC002,Machine Learning Specialization,Coursera,2023-01-12
+SYN2024CSE005,Data Structures Bootcamp,NPTEL,2023-08-28
+SYN2024CSE005,Python for Everybody,Coursera,2022-11-19
+SYN2024ITD003,Git & GitHub,Coursera,2022-02-02
+SYN2024ELE001,Data Structures Bootcamp,NPTEL,2023-09-24
+SYN2024CSE006,Project Management Basics,Google,2023-11-06
+SYN2024ITD004,SQL Fundamentals,Udemy,2023-05-04
+SYN2024ITD004,AWS Cloud Practitioner,Amazon Web Services,2023-10-17
+SYN2024ITD005,AutoCAD Essentials,Autodesk,2023-01-09
+SYN2024ITD005,Java Programming,Oracle,2022-11-27
+SYN2024ITD005,Communication Skills,NPTEL,2022-03-22
+SYN2024ITD006,Java Programming,Oracle,2023-07-13
+SYN2024ITD006,AutoCAD Essentials,Autodesk,2023-10-10
+SYN2024ITD006,Git & GitHub,Coursera,2023-04-26
+SYN2024DSC003,Java Programming,Oracle,2022-06-18
+SYN2024DSC003,Git & GitHub,Coursera,2023-01-05
+SYN2024DSC003,Azure Fundamentals,Microsoft,2023-07-22
+SYN2024ITD007,Data Structures Bootcamp,NPTEL,2022-01-21
+SYN2024ITD007,SQL Fundamentals,Udemy,2022-10-03
+SYN2024ITD007,Azure Fundamentals,Microsoft,2023-04-05
+SYN2024CSE007,Machine Learning Specialization,Coursera,2023-09-30
+SYN2024CSE007,AutoCAD Essentials,Autodesk,2023-10-26
+SYN2024MEC001,Project Management Basics,Google,2022-12-04
+SYN2024MEC002,Data Structures Bootcamp,NPTEL,2023-10-31
+SYN2024MEC002,Python for Everybody,Coursera,2022-10-09
+SYN2024CSE008,Git & GitHub,Coursera,2022-02-21
+SYN2024ECE007,Embedded Systems Basics,NPTEL,2023-08-28
+SYN2024CSE009,Machine Learning Specialization,Coursera,2022-05-29
+SYN2024CSE009,SQL Fundamentals,Udemy,2023-08-05
+SYN2024CSE009,AWS Cloud Practitioner,Amazon Web Services,2023-03-23
+SYN2024CSE009,Communication Skills,NPTEL,2023-11-12
+SYN2024AIM003,Git & GitHub,Coursera,2023-08-16
+SYN2024AIM003,Project Management Basics,Google,2023-06-18
+SYN2024AIM003,AWS Cloud Practitioner,Amazon Web Services,2023-10-13
+SYN2024ECE009,AWS Cloud Practitioner,Amazon Web Services,2022-12-08
+SYN2024ECE009,Machine Learning Specialization,Coursera,2022-12-10
+SYN2024ECE009,Python for Everybody,Coursera,2022-01-18
+SYN2024ECE009,Data Structures Bootcamp,NPTEL,2023-06-23
+SYN2024ELE002,Project Management Basics,Google,2023-04-29
+SYN2024CSE010,Embedded Systems Basics,NPTEL,2023-02-17
+SYN2024CSE010,Machine Learning Specialization,Coursera,2022-09-12
+SYN2024CSE010,Data Structures Bootcamp,NPTEL,2023-03-17
+SYN2024CSE010,Project Management Basics,Google,2022-06-06
+SYN2024CIV004,SQL Fundamentals,Udemy,2023-06-10
+SYN2024CIV004,Project Management Basics,Google,2023-04-06
+SYN2024CSE011,Communication Skills,NPTEL,2022-05-23
+SYN2024CSE011,AutoCAD Essentials,Autodesk,2022-03-07
+SYN2024CSE011,AWS Cloud Practitioner,Amazon Web Services,2023-01-02
+SYN2024CSE011,Machine Learning Specialization,Coursera,2023-01-07
+SYN2024ECE010,Data Structures Bootcamp,NPTEL,2023-10-15
+SYN2024ECE010,Git & GitHub,Coursera,2022-12-29
+SYN2024MEC003,Machine Learning Specialization,Coursera,2023-06-29
+SYN2024MEC004,Project Management Basics,Google,2022-08-12
+SYN2024MEC004,SQL Fundamentals,Udemy,2022-05-26
+SYN2024MEC004,Data Structures Bootcamp,NPTEL,2022-11-10
+SYN2024DSC005,Data Structures Bootcamp,NPTEL,2022-09-30
+SYN2024DSC005,Azure Fundamentals,Microsoft,2023-07-05
+SYN2024CIV005,Git & GitHub,Coursera,2023-10-31
+SYN2024AIM005,Java Programming,Oracle,2022-04-10
+SYN2024AIM005,Azure Fundamentals,Microsoft,2022-06-24
+SYN2024AIM005,AWS Cloud Practitioner,Amazon Web Services,2022-02-19
+SYN2024ITD009,Git & GitHub,Coursera,2023-07-03
+SYN2024ITD009,Machine Learning Specialization,Coursera,2022-05-27
+SYN2024ITD009,AutoCAD Essentials,Autodesk,2023-08-11
+SYN2024CIV006,AutoCAD Essentials,Autodesk,2023-05-21
+SYN2024CSE012,Project Management Basics,Google,2023-07-03
+SYN2024CSE013,SQL Fundamentals,Udemy,2022-11-19
+SYN2024CSE013,AutoCAD Essentials,Autodesk,2022-08-14
+SYN2024CSE013,Java Programming,Oracle,2022-03-09
+SYN2024ITD010,Machine Learning Specialization,Coursera,2023-04-12
+SYN2024CIV007,SQL Fundamentals,Udemy,2023-09-16
+SYN2024ELE004,Azure Fundamentals,Microsoft,2022-09-30
+SYN2024ELE004,Communication Skills,NPTEL,2023-04-26
+SYN2024ELE004,SQL Fundamentals,Udemy,2023-04-16
+SYN2024MEC006,Git & GitHub,Coursera,2023-06-21
+SYN2024MEC006,Java Programming,Oracle,2022-10-04
+SYN2024MEC006,Communication Skills,NPTEL,2023-09-24
+SYN2024MEC007,Git & GitHub,Coursera,2023-03-06
+SYN2024MEC007,Embedded Systems Basics,NPTEL,2023-04-10
+SYN2024MEC007,Machine Learning Specialization,Coursera,2023-05-25
+SYN2024MEC007,SQL Fundamentals,Udemy,2022-05-05
+SYN2024ITD011,SQL Fundamentals,Udemy,2022-10-15
+SYN2024ITD011,Project Management Basics,Google,2023-05-04
+SYN2024ITD011,Embedded Systems Basics,NPTEL,2022-05-10
+SYN2024DSC006,Python for Everybody,Coursera,2023-02-15
+SYN2024ECE011,Machine Learning Specialization,Coursera,2023-07-06
+SYN2024DSC007,Machine Learning Specialization,Coursera,2023-04-30
+SYN2024DSC007,Azure Fundamentals,Microsoft,2022-06-09
+SYN2024DSC007,Git & GitHub,Coursera,2023-06-20
+SYN2024CSE014,Communication Skills,NPTEL,2023-08-15
+SYN2024ELE006,Embedded Systems Basics,NPTEL,2023-02-26
+SYN2024ELE006,Machine Learning Specialization,Coursera,2023-03-26
+SYN2024AIM007,AWS Cloud Practitioner,Amazon Web Services,2022-05-02
+SYN2024AIM007,Communication Skills,NPTEL,2022-03-04
+SYN2024CIV008,Git & GitHub,Coursera,2022-02-10
+SYN2024CIV008,Python for Everybody,Coursera,2022-06-07
+SYN2024AIM008,Data Structures Bootcamp,NPTEL,2022-03-26
+SYN2024AIM008,Python for Everybody,Coursera,2023-11-13
+SYN2024CSE015,AWS Cloud Practitioner,Amazon Web Services,2022-11-24
+SYN2024MEC008,Communication Skills,NPTEL,2022-08-08
+SYN2024MEC008,Java Programming,Oracle,2023-03-18
+SYN2024CSE016,AWS Cloud Practitioner,Amazon Web Services,2023-03-20
+SYN2024AIM009,Java Programming,Oracle,2022-05-17
+SYN2024AIM009,SQL Fundamentals,Udemy,2023-06-16
+SYN2024ECE012,Java Programming,Oracle,2022-03-12
+SYN2024MEC009,AWS Cloud Practitioner,Amazon Web Services,2023-03-23
+SYN2024MEC009,Embedded Systems Basics,NPTEL,2023-05-05
+SYN2024MEC009,Project Management Basics,Google,2022-06-02
+SYN2024AIM010,Project Management Basics,Google,2023-09-23
+SYN2024AIM010,Communication Skills,NPTEL,2022-12-24
+SYN2024AIM010,SQL Fundamentals,Udemy,2022-07-02
+SYN2024DSC008,Project Management Basics,Google,2023-10-02
+SYN2024DSC008,Java Programming,Oracle,2023-06-10
+SYN2024ELE007,Communication Skills,NPTEL,2022-09-15
+SYN2024ELE007,SQL Fundamentals,Udemy,2023-08-10
+SYN2024ELE007,Project Management Basics,Google,2023-03-02
+SYN2024CIV009,Communication Skills,NPTEL,2023-10-12
+SYN2024CIV009,Azure Fundamentals,Microsoft,2023-03-27
+SYN2024CIV009,Python for Everybody,Coursera,2023-08-13
+SYN2024ITD012,AutoCAD Essentials,Autodesk,2023-03-15
+SYN2024CSE017,Communication Skills,NPTEL,2022-06-06
+SYN2024CSE019,Embedded Systems Basics,NPTEL,2023-01-08
+SYN2024CSE019,Git & GitHub,Coursera,2022-07-12
+SYN2024CSE019,SQL Fundamentals,Udemy,2023-07-10
+SYN2024ECE013,Data Structures Bootcamp,NPTEL,2023-05-19
+SYN2024ECE013,Azure Fundamentals,Microsoft,2023-04-10
+SYN2024ECE013,Communication Skills,NPTEL,2022-01-17
+SYN2024CSE020,Azure Fundamentals,Microsoft,2022-05-15
+SYN2024CSE020,Java Programming,Oracle,2022-06-27
+SYN2024ITD013,SQL Fundamentals,Udemy,2023-05-10
+SYN2024ELE008,Machine Learning Specialization,Coursera,2022-11-30
+SYN2024ELE008,Java Programming,Oracle,2022-11-02
+SYN2024ELE008,SQL Fundamentals,Udemy,2023-09-28
+SYN2024ECE014,Java Programming,Oracle,2023-01-11
+SYN2024ECE014,SQL Fundamentals,Udemy,2022-07-14
+SYN2024ECE014,Machine Learning Specialization,Coursera,2023-07-14
+SYN2024ELE009,Project Management Basics,Google,2022-02-15
+SYN2024ELE010,Machine Learning Specialization,Coursera,2022-10-23
+SYN2024ELE010,Data Structures Bootcamp,NPTEL,2023-07-09
+SYN2024CIV010,Machine Learning Specialization,Coursera,2023-08-16
+SYN2024DSC009,Communication Skills,NPTEL,2023-06-09
+SYN2024DSC009,AWS Cloud Practitioner,Amazon Web Services,2023-07-25
+SYN2024ECE015,Git & GitHub,Coursera,2022-02-13
+SYN2024ECE015,AWS Cloud Practitioner,Amazon Web Services,2022-06-09
+SYN2024ECE015,SQL Fundamentals,Udemy,2023-06-08
+SYN2024CIV011,Git & GitHub,Coursera,2023-09-24
+SYN2024AIM013,Azure Fundamentals,Microsoft,2022-04-05
+SYN2024AIM013,Data Structures Bootcamp,NPTEL,2022-02-11
+SYN2024CSE023,AutoCAD Essentials,Autodesk,2022-04-13
+SYN2024CSE023,Project Management Basics,Google,2022-04-02
+SYN2024ECE016,Embedded Systems Basics,NPTEL,2022-10-08
+SYN2024ECE017,Python for Everybody,Coursera,2022-12-19
+SYN2024ECE017,Azure Fundamentals,Microsoft,2023-03-30
+SYN2025CIV001,Machine Learning Specialization,Coursera,2024-07-27
+SYN2025ECE001,Data Structures Bootcamp,NPTEL,2023-01-23
+SYN2025CIV002,Git & GitHub,Coursera,2024-02-10
+SYN2025MEC001,Machine Learning Specialization,Coursera,2024-08-20
+SYN2025MEC001,AWS Cloud Practitioner,Amazon Web Services,2023-09-03
+SYN2025MEC001,Azure Fundamentals,Microsoft,2023-06-27
+SYN2025MEC001,Embedded Systems Basics,NPTEL,2024-02-26
+SYN2025ITD002,Java Programming,Oracle,2024-05-22
+SYN2025ELE001,Python for Everybody,Coursera,2023-06-15
+SYN2025CSE002,SQL Fundamentals,Udemy,2024-01-29
+SYN2025MEC002,Python for Everybody,Coursera,2023-05-11
+SYN2025MEC002,AutoCAD Essentials,Autodesk,2023-12-08
+SYN2025MEC002,AWS Cloud Practitioner,Amazon Web Services,2024-11-02
+SYN2025MEC002,SQL Fundamentals,Udemy,2024-02-13
+SYN2025AIM001,SQL Fundamentals,Udemy,2024-08-02
+SYN2025AIM001,Machine Learning Specialization,Coursera,2024-10-16
+SYN2025AIM001,Embedded Systems Basics,NPTEL,2023-05-14
+SYN2025AIM001,AutoCAD Essentials,Autodesk,2023-02-19
+SYN2025AIM001,Python for Everybody,Coursera,2024-09-21
+SYN2025ITD003,SQL Fundamentals,Udemy,2023-01-24
+SYN2025ITD003,Git & GitHub,Coursera,2023-09-22
+SYN2025ECE002,AutoCAD Essentials,Autodesk,2023-11-11
+SYN2025MEC004,Python for Everybody,Coursera,2023-11-17
+SYN2025MEC004,Git & GitHub,Coursera,2024-01-08
+SYN2025MEC004,Communication Skills,NPTEL,2024-08-10
+SYN2025MEC004,Data Structures Bootcamp,NPTEL,2024-04-13
+SYN2025DSC001,Python for Everybody,Coursera,2024-06-05
+SYN2025ITD005,Communication Skills,NPTEL,2024-05-20
+SYN2025ECE004,SQL Fundamentals,Udemy,2024-06-15
+SYN2025ECE004,Project Management Basics,Google,2023-10-19
+SYN2025ECE004,Git & GitHub,Coursera,2024-08-14
+SYN2025MEC005,Git & GitHub,Coursera,2023-07-30
+SYN2025MEC005,SQL Fundamentals,Udemy,2023-05-18
+SYN2025ITD006,Embedded Systems Basics,NPTEL,2024-06-16
+SYN2025ITD006,SQL Fundamentals,Udemy,2024-08-21
+SYN2025ITD006,Git & GitHub,Coursera,2024-08-02
+SYN2025AIM003,AWS Cloud Practitioner,Amazon Web Services,2023-04-16
+SYN2025AIM003,SQL Fundamentals,Udemy,2023-07-02
+SYN2025AIM003,Communication Skills,NPTEL,2023-03-29
+SYN2025ELE002,Data Structures Bootcamp,NPTEL,2024-07-15
+SYN2025CSE004,Python for Everybody,Coursera,2023-12-23
+SYN2025CSE005,Embedded Systems Basics,NPTEL,2023-03-17
+SYN2025ECE005,Azure Fundamentals,Microsoft,2023-05-05
+SYN2025ECE005,Git & GitHub,Coursera,2024-03-29
+SYN2025CSE006,Data Structures Bootcamp,NPTEL,2024-02-10
+SYN2025CSE006,Project Management Basics,Google,2023-05-03
+SYN2025MEC007,Azure Fundamentals,Microsoft,2024-04-09
+SYN2025MEC007,Git & GitHub,Coursera,2023-06-02
+SYN2025MEC007,Machine Learning Specialization,Coursera,2023-08-08
+SYN2025MEC007,Communication Skills,NPTEL,2024-11-05
+SYN2025DSC002,Azure Fundamentals,Microsoft,2023-03-09
+SYN2025DSC002,Machine Learning Specialization,Coursera,2024-01-06
+SYN2025DSC002,Communication Skills,NPTEL,2024-01-30
+SYN2025DSC002,SQL Fundamentals,Udemy,2023-03-31
+SYN2025DSC002,Java Programming,Oracle,2024-06-19
+SYN2025CSE007,Java Programming,Oracle,2023-07-09
+SYN2025CSE008,Python for Everybody,Coursera,2023-10-26
+SYN2025AIM004,Java Programming,Oracle,2024-04-09
+SYN2025CSE009,AWS Cloud Practitioner,Amazon Web Services,2023-06-11
+SYN2025CSE010,Project Management Basics,Google,2023-03-31
+SYN2025CSE010,AWS Cloud Practitioner,Amazon Web Services,2024-04-17
+SYN2025CSE010,Git & GitHub,Coursera,2024-01-13
+SYN2025CSE011,SQL Fundamentals,Udemy,2024-08-27
+SYN2025AIM005,Azure Fundamentals,Microsoft,2024-04-19
+SYN2025AIM005,Project Management Basics,Google,2023-10-24
+SYN2025CSE013,Git & GitHub,Coursera,2024-01-04
+SYN2025ECE006,Data Structures Bootcamp,NPTEL,2024-01-17
+SYN2025ELE003,Project Management Basics,Google,2024-08-12
+SYN2025ELE003,Embedded Systems Basics,NPTEL,2023-08-17
+SYN2025ELE003,SQL Fundamentals,Udemy,2023-02-27
+SYN2025ELE003,Azure Fundamentals,Microsoft,2023-08-27
+SYN2025DSC003,Project Management Basics,Google,2023-02-27
+SYN2025DSC003,AWS Cloud Practitioner,Amazon Web Services,2023-03-29
+SYN2025DSC003,Python for Everybody,Coursera,2024-04-03
+SYN2025DSC004,Python for Everybody,Coursera,2023-03-06
+SYN2025DSC004,SQL Fundamentals,Udemy,2023-12-12
+SYN2025DSC004,Project Management Basics,Google,2023-01-30
+SYN2025ITD007,Project Management Basics,Google,2023-09-27
+SYN2025ITD007,AWS Cloud Practitioner,Amazon Web Services,2023-09-24
+SYN2025MEC008,Communication Skills,NPTEL,2024-02-19
+SYN2025MEC008,Git & GitHub,Coursera,2023-06-12
+SYN2025MEC009,Embedded Systems Basics,NPTEL,2023-06-10
+SYN2025MEC009,Project Management Basics,Google,2024-04-26
+SYN2025AIM006,Embedded Systems Basics,NPTEL,2023-11-01
+SYN2025AIM006,SQL Fundamentals,Udemy,2023-09-12
+SYN2025AIM007,Java Programming,Oracle,2023-09-07
+SYN2025AIM008,Python for Everybody,Coursera,2024-03-10
+SYN2025AIM008,Java Programming,Oracle,2023-08-30
+SYN2025ECE007,Java Programming,Oracle,2023-03-23
+SYN2025ECE007,Embedded Systems Basics,NPTEL,2024-11-05
+SYN2025ECE007,Python for Everybody,Coursera,2023-04-17
+SYN2025ITD008,Machine Learning Specialization,Coursera,2023-08-08
+SYN2025ITD008,Python for Everybody,Coursera,2023-08-09
+SYN2025CSE015,Embedded Systems Basics,NPTEL,2023-07-17
+SYN2025CSE015,AWS Cloud Practitioner,Amazon Web Services,2023-05-18
+SYN2025CSE015,SQL Fundamentals,Udemy,2023-03-19
+SYN2025DSC005,Data Structures Bootcamp,NPTEL,2023-02-24
+SYN2025DSC005,Java Programming,Oracle,2023-08-17
+SYN2025ITD009,Data Structures Bootcamp,NPTEL,2023-05-27
+SYN2025ITD009,Git & GitHub,Coursera,2023-04-20
+SYN2025ITD009,Azure Fundamentals,Microsoft,2024-11-08
+SYN2025CSE016,Java Programming,Oracle,2024-09-07
+SYN2025MEC010,Python for Everybody,Coursera,2024-04-14
+SYN2025MEC010,AWS Cloud Practitioner,Amazon Web Services,2023-12-20
+SYN2025CSE017,SQL Fundamentals,Udemy,2023-02-03
+SYN2025CSE017,Project Management Basics,Google,2023-10-04
+SYN2025CSE017,Git & GitHub,Coursera,2023-05-31
+SYN2025CIV004,Machine Learning Specialization,Coursera,2023-07-31
+SYN2025CIV004,AWS Cloud Practitioner,Amazon Web Services,2023-01-23
+SYN2025CIV004,SQL Fundamentals,Udemy,2023-03-18
+SYN2025MEC011,Project Management Basics,Google,2023-11-10
+SYN2025MEC011,Data Structures Bootcamp,NPTEL,2023-05-27
+SYN2025MEC011,Machine Learning Specialization,Coursera,2023-12-05
+SYN2025MEC011,Communication Skills,NPTEL,2024-06-04
+SYN2025CIV005,AWS Cloud Practitioner,Amazon Web Services,2023-06-11
+SYN2025CIV005,Project Management Basics,Google,2023-12-08
+SYN2025CIV006,Azure Fundamentals,Microsoft,2024-09-14
+SYN2025ECE008,Data Structures Bootcamp,NPTEL,2024-06-24
+SYN2025ECE008,Communication Skills,NPTEL,2023-05-01
+SYN2025ELE005,AutoCAD Essentials,Autodesk,2024-02-09
+SYN2025ELE005,Embedded Systems Basics,NPTEL,2023-05-01
+SYN2025ELE005,Java Programming,Oracle,2023-08-13
+SYN2025CSE019,Embedded Systems Basics,NPTEL,2024-03-04
+SYN2025CSE019,Python for Everybody,Coursera,2023-08-06
+SYN2025CSE019,Machine Learning Specialization,Coursera,2023-06-19
+SYN2025ITD010,Project Management Basics,Google,2024-01-25
+SYN2025ITD010,AWS Cloud Practitioner,Amazon Web Services,2024-07-22
+SYN2025ITD010,Data Structures Bootcamp,NPTEL,2024-01-18
+SYN2025ITD010,Git & GitHub,Coursera,2023-03-07
+SYN2025ITD011,Machine Learning Specialization,Coursera,2024-08-17
+SYN2025ITD011,Java Programming,Oracle,2024-02-21
+SYN2025MEC013,Project Management Basics,Google,2023-08-05
+SYN2025ITD012,AutoCAD Essentials,Autodesk,2023-05-19
+SYN2025ECE009,Azure Fundamentals,Microsoft,2023-09-09
+SYN2025ECE009,AWS Cloud Practitioner,Amazon Web Services,2024-03-21
+SYN2025AIM009,Java Programming,Oracle,2023-02-06
+SYN2025CSE020,Python for Everybody,Coursera,2024-07-27
+SYN2025CSE020,Machine Learning Specialization,Coursera,2024-03-25
+SYN2025CSE020,Git & GitHub,Coursera,2024-10-28
+SYN2025ITD013,Communication Skills,NPTEL,2024-03-31
+SYN2025ITD013,Embedded Systems Basics,NPTEL,2023-07-10
+SYN2025ITD014,Python for Everybody,Coursera,2024-03-16
+SYN2025ITD014,Azure Fundamentals,Microsoft,2023-11-23
+SYN2025ITD014,Project Management Basics,Google,2024-06-11
+SYN2025ITD014,Communication Skills,NPTEL,2023-07-18
+SYN2025DSC007,Data Structures Bootcamp,NPTEL,2023-08-10
+SYN2025DSC007,Machine Learning Specialization,Coursera,2024-05-08
+SYN2025DSC009,Python for Everybody,Coursera,2024-05-10
+SYN2025DSC009,Project Management Basics,Google,2024-10-20
+SYN2025DSC009,Azure Fundamentals,Microsoft,2024-10-02
+SYN2025DSC010,Communication Skills,NPTEL,2023-06-03
+SYN2025DSC010,Data Structures Bootcamp,NPTEL,2024-06-13
+SYN2025ELE006,Azure Fundamentals,Microsoft,2024-05-17
+SYN2025ELE006,AWS Cloud Practitioner,Amazon Web Services,2024-08-10
+SYN2025AIM011,Communication Skills,NPTEL,2023-09-22
+SYN2025AIM011,Python for Everybody,Coursera,2023-03-28
+SYN2025CIV007,Communication Skills,NPTEL,2024-01-31
+SYN2025CIV007,Azure Fundamentals,Microsoft,2024-05-08
+SYN2025CIV008,SQL Fundamentals,Udemy,2023-11-29
+SYN2025CIV008,Project Management Basics,Google,2023-08-07
+SYN2025ITD015,Git & GitHub,Coursera,2023-08-15
+SYN2025ITD015,Machine Learning Specialization,Coursera,2024-10-25
+SYN2025DSC011,AutoCAD Essentials,Autodesk,2023-05-20
+SYN2025ITD016,Java Programming,Oracle,2024-08-22
+SYN2025ITD016,Machine Learning Specialization,Coursera,2023-09-20
+SYN2025MEC014,Azure Fundamentals,Microsoft,2023-08-09
+SYN2025MEC014,AWS Cloud Practitioner,Amazon Web Services,2024-06-20
+SYN2025ECE010,SQL Fundamentals,Udemy,2023-04-12
+SYN2025ECE010,Embedded Systems Basics,NPTEL,2024-04-08
+SYN2025MEC015,Data Structures Bootcamp,NPTEL,2024-03-08
+SYN2025MEC015,AWS Cloud Practitioner,Amazon Web Services,2024-03-26
+SYN2025ECE011,AutoCAD Essentials,Autodesk,2023-01-21
+SYN2025AIM012,Embedded Systems Basics,NPTEL,2023-06-08
+SYN2025AIM012,Azure Fundamentals,Microsoft,2023-10-13
+SYN2025ELE007,Java Programming,Oracle,2023-11-19
+SYN2025ELE008,SQL Fundamentals,Udemy,2024-08-18
+SYN2025ELE008,Azure Fundamentals,Microsoft,2024-11-14
+SYN2025ELE008,Data Structures Bootcamp,NPTEL,2024-01-24
+SYN2025ELE008,Embedded Systems Basics,NPTEL,2023-11-03
+SYN2025MEC016,AWS Cloud Practitioner,Amazon Web Services,2023-10-08
+SYN2025CSE021,Embedded Systems Basics,NPTEL,2024-08-27
+SYN2025ECE012,Embedded Systems Basics,NPTEL,2023-05-20
+SYN2025CSE022,AWS Cloud Practitioner,Amazon Web Services,2023-06-24
+SYN2025CSE022,Data Structures Bootcamp,NPTEL,2023-12-06
+SYN2025CSE022,Python for Everybody,Coursera,2023-12-01
+SYN2025ELE009,AutoCAD Essentials,Autodesk,2024-05-17
+SYN2025ELE009,Embedded Systems Basics,NPTEL,2023-10-20
+SYN2025ELE009,Communication Skills,NPTEL,2023-06-05
+SYN2025ELE009,Git & GitHub,Coursera,2023-05-04
+SYN2025ELE009,Azure Fundamentals,Microsoft,2023-06-14
+SYN2025CSE023,AutoCAD Essentials,Autodesk,2024-03-22
+SYN2025CIV009,Communication Skills,NPTEL,2023-10-21
+SYN2025CIV009,Embedded Systems Basics,NPTEL,2023-11-15
+SYN2025CIV009,Python for Everybody,Coursera,2024-10-10
+SYN2026CSE001,Project Management Basics,Google,2025-11-02
+SYN2026CIV001,Data Structures Bootcamp,NPTEL,2024-12-09
+SYN2026CIV001,Project Management Basics,Google,2025-06-21
+SYN2026MEC001,Communication Skills,NPTEL,2025-10-06
+SYN2026MEC001,Project Management Basics,Google,2025-06-09
+SYN2026ECE001,Git & GitHub,Coursera,2024-12-12
+SYN2026ECE001,Data Structures Bootcamp,NPTEL,2024-03-10
+SYN2026ECE001,AWS Cloud Practitioner,Amazon Web Services,2025-10-12
+SYN2026ELE001,Machine Learning Specialization,Coursera,2025-09-05
+SYN2026ELE001,Data Structures Bootcamp,NPTEL,2025-09-04
+SYN2026ELE001,Project Management Basics,Google,2025-03-02
+SYN2026MEC002,AWS Cloud Practitioner,Amazon Web Services,2024-07-12
+SYN2026MEC002,Embedded Systems Basics,NPTEL,2024-05-24
+SYN2026CIV002,AutoCAD Essentials,Autodesk,2024-11-16
+SYN2026CIV002,AWS Cloud Practitioner,Amazon Web Services,2025-01-07
+SYN2026ECE002,Data Structures Bootcamp,NPTEL,2025-09-10
+SYN2026ECE002,Communication Skills,NPTEL,2024-06-15
+SYN2026ECE002,SQL Fundamentals,Udemy,2024-12-28
+SYN2026CSE002,Project Management Basics,Google,2024-04-18
+SYN2026ECE003,Communication Skills,NPTEL,2025-01-09
+SYN2026ECE003,Java Programming,Oracle,2025-03-13
+SYN2026AIM002,Data Structures Bootcamp,NPTEL,2024-04-02
+SYN2026ECE004,Machine Learning Specialization,Coursera,2024-06-25
+SYN2026ECE004,Git & GitHub,Coursera,2025-04-20
+SYN2026ECE005,SQL Fundamentals,Udemy,2025-02-23
+SYN2026ECE005,AWS Cloud Practitioner,Amazon Web Services,2025-02-17
+SYN2026MEC003,Machine Learning Specialization,Coursera,2024-07-19
+SYN2026MEC003,AutoCAD Essentials,Autodesk,2025-10-08
+SYN2026MEC003,Data Structures Bootcamp,NPTEL,2024-05-18
+SYN2026MEC003,Java Programming,Oracle,2025-10-20
+SYN2026MEC003,SQL Fundamentals,Udemy,2025-10-29
+SYN2026ITD003,Embedded Systems Basics,NPTEL,2024-10-30
+SYN2026ITD003,Azure Fundamentals,Microsoft,2024-09-12
+SYN2026ITD003,Communication Skills,NPTEL,2025-03-22
+SYN2026CIV003,Python for Everybody,Coursera,2024-01-23
+SYN2026CIV003,Communication Skills,NPTEL,2024-12-05
+SYN2026CIV003,Git & GitHub,Coursera,2025-01-08
+SYN2026CIV003,Project Management Basics,Google,2024-06-10
+SYN2026CIV003,Embedded Systems Basics,NPTEL,2024-08-14
+SYN2026CSE003,AWS Cloud Practitioner,Amazon Web Services,2025-07-11
+SYN2026CSE003,Project Management Basics,Google,2025-07-15
+SYN2026CSE003,AutoCAD Essentials,Autodesk,2024-11-08
+SYN2026CSE005,AutoCAD Essentials,Autodesk,2024-01-27
+SYN2026ECE007,Machine Learning Specialization,Coursera,2024-12-27
+SYN2026ECE007,Embedded Systems Basics,NPTEL,2024-01-26
+SYN2026ECE008,Azure Fundamentals,Microsoft,2025-10-19
+SYN2026ECE008,AutoCAD Essentials,Autodesk,2024-09-14
+SYN2026ECE008,Data Structures Bootcamp,NPTEL,2025-01-22
+SYN2026ECE008,Java Programming,Oracle,2025-07-08
+SYN2026MEC004,Project Management Basics,Google,2024-06-25
+SYN2026MEC004,AutoCAD Essentials,Autodesk,2025-09-04
+SYN2026MEC004,SQL Fundamentals,Udemy,2025-07-04
+SYN2026MEC004,Java Programming,Oracle,2024-07-26
+SYN2026ELE004,Git & GitHub,Coursera,2024-03-14
+SYN2026AIM003,Data Structures Bootcamp,NPTEL,2024-06-04
+SYN2026AIM003,SQL Fundamentals,Udemy,2024-12-19
+SYN2026AIM003,Machine Learning Specialization,Coursera,2024-04-23
+SYN2026DSC002,Communication Skills,NPTEL,2024-10-08
+SYN2026DSC003,AWS Cloud Practitioner,Amazon Web Services,2025-04-21
+SYN2026DSC003,AutoCAD Essentials,Autodesk,2024-07-19
+SYN2026DSC003,Azure Fundamentals,Microsoft,2024-04-08
+SYN2026CIV004,Embedded Systems Basics,NPTEL,2025-01-01
+SYN2026CIV004,SQL Fundamentals,Udemy,2024-08-21
+SYN2026CIV004,Data Structures Bootcamp,NPTEL,2024-11-01
+SYN2026CIV004,Java Programming,Oracle,2024-06-11
+SYN2026ITD005,AutoCAD Essentials,Autodesk,2025-08-26
+SYN2026ITD005,Communication Skills,NPTEL,2024-06-06
+SYN2026ELE005,Azure Fundamentals,Microsoft,2025-03-19
+SYN2026ELE005,AWS Cloud Practitioner,Amazon Web Services,2025-04-21
+SYN2026ECE009,Embedded Systems Basics,NPTEL,2025-03-06
+SYN2026ECE009,Azure Fundamentals,Microsoft,2024-01-24
+SYN2026ECE009,Data Structures Bootcamp,NPTEL,2025-02-25
+SYN2026CIV005,Python for Everybody,Coursera,2024-05-08
+SYN2026CIV005,Java Programming,Oracle,2025-03-24
+SYN2026ELE006,AutoCAD Essentials,Autodesk,2024-02-15
+SYN2026ITD006,SQL Fundamentals,Udemy,2024-03-18
+SYN2026ITD006,Java Programming,Oracle,2025-07-09
+SYN2026ITD006,Data Structures Bootcamp,NPTEL,2025-11-11
+SYN2026ITD006,AutoCAD Essentials,Autodesk,2024-04-09
+SYN2026ITD006,Python for Everybody,Coursera,2025-05-03
+SYN2026CIV006,Machine Learning Specialization,Coursera,2024-05-19
+SYN2026CIV006,AutoCAD Essentials,Autodesk,2024-10-19
+SYN2026CIV006,Azure Fundamentals,Microsoft,2025-07-11
+SYN2026ELE007,Communication Skills,NPTEL,2025-05-07
+SYN2026CIV007,Java Programming,Oracle,2024-05-05
+SYN2026CIV007,Project Management Basics,Google,2025-02-18
+SYN2026CIV007,AutoCAD Essentials,Autodesk,2025-07-08
+SYN2026CIV007,Communication Skills,NPTEL,2025-08-09
+SYN2026CIV007,AWS Cloud Practitioner,Amazon Web Services,2024-11-15
+SYN2026CSE008,Embedded Systems Basics,NPTEL,2025-03-23
+SYN2026CSE008,Java Programming,Oracle,2025-08-10
+SYN2026CSE008,Project Management Basics,Google,2025-09-23
+SYN2026CSE008,Azure Fundamentals,Microsoft,2025-01-26
+SYN2026MEC005,Embedded Systems Basics,NPTEL,2025-09-13
+SYN2026ECE010,Project Management Basics,Google,2025-07-04
+SYN2026ECE010,AWS Cloud Practitioner,Amazon Web Services,2024-01-27
+SYN2026CSE009,AWS Cloud Practitioner,Amazon Web Services,2024-05-02
+SYN2026ELE008,Project Management Basics,Google,2024-03-25
+SYN2026ELE008,Git & GitHub,Coursera,2024-05-29
+SYN2026CSE010,Data Structures Bootcamp,NPTEL,2024-02-13
+SYN2026CSE010,Python for Everybody,Coursera,2024-12-07
+SYN2026ITD007,Machine Learning Specialization,Coursera,2025-08-22
+SYN2026MEC006,Azure Fundamentals,Microsoft,2024-04-12
+SYN2026MEC006,Git & GitHub,Coursera,2024-04-24
+SYN2026AIM004,Machine Learning Specialization,Coursera,2025-01-04
+SYN2026AIM004,Python for Everybody,Coursera,2025-08-29
+SYN2026ITD008,AutoCAD Essentials,Autodesk,2025-06-14
+SYN2026ITD009,Embedded Systems Basics,NPTEL,2025-10-10
+SYN2026ITD009,SQL Fundamentals,Udemy,2025-04-30
+SYN2026DSC006,Azure Fundamentals,Microsoft,2025-10-30
+SYN2026DSC006,Data Structures Bootcamp,NPTEL,2024-07-04
+SYN2026DSC006,Python for Everybody,Coursera,2025-04-12
+SYN2026ELE009,AutoCAD Essentials,Autodesk,2025-04-03
+SYN2026CSE011,Communication Skills,NPTEL,2025-04-06
+SYN2026CSE011,Machine Learning Specialization,Coursera,2024-03-27
+SYN2026CSE011,Data Structures Bootcamp,NPTEL,2025-01-16
+SYN2026CSE011,SQL Fundamentals,Udemy,2024-05-04
+SYN2026CSE011,Java Programming,Oracle,2025-10-12
+SYN2026MEC007,Communication Skills,NPTEL,2025-01-07
+SYN2026AIM005,Communication Skills,NPTEL,2025-05-25
+SYN2026CSE012,Communication Skills,NPTEL,2024-05-06
+SYN2026CIV010,Data Structures Bootcamp,NPTEL,2025-09-03
+SYN2026ECE013,Java Programming,Oracle,2025-08-17
+SYN2026CSE013,Java Programming,Oracle,2024-07-21
+SYN2026MEC009,Python for Everybody,Coursera,2024-07-06
+SYN2026MEC009,Project Management Basics,Google,2024-07-24
+SYN2026CSE014,SQL Fundamentals,Udemy,2024-04-05
+SYN2026CSE014,Java Programming,Oracle,2024-10-23
+SYN2026CSE014,Project Management Basics,Google,2025-06-07
+SYN2026AIM006,Java Programming,Oracle,2025-04-06
+SYN2026AIM006,Project Management Basics,Google,2025-09-13
+SYN2026AIM006,SQL Fundamentals,Udemy,2024-08-18
+SYN2026CSE015,Azure Fundamentals,Microsoft,2024-05-03
+SYN2026CSE015,Python for Everybody,Coursera,2024-03-20
+SYN2026CSE015,Project Management Basics,Google,2024-01-18
+SYN2026ELE010,AWS Cloud Practitioner,Amazon Web Services,2024-05-21
+SYN2026ELE010,Azure Fundamentals,Microsoft,2024-12-27
+SYN2026CIV011,Git & GitHub,Coursera,2024-07-15
+SYN2026CIV011,SQL Fundamentals,Udemy,2024-06-24
+SYN2026CIV011,Azure Fundamentals,Microsoft,2025-02-19
+SYN2026CIV011,Communication Skills,NPTEL,2024-12-10
+SYN2026ECE014,AWS Cloud Practitioner,Amazon Web Services,2025-11-13
+SYN2026CSE016,Python for Everybody,Coursera,2024-10-17
+SYN2026CSE016,Java Programming,Oracle,2025-03-21
+SYN2026CSE017,AWS Cloud Practitioner,Amazon Web Services,2024-05-21
+SYN2026CSE018,Machine Learning Specialization,Coursera,2025-04-18
+SYN2026CSE018,AWS Cloud Practitioner,Amazon Web Services,2024-05-19
+SYN2026ECE015,SQL Fundamentals,Udemy,2025-07-26
+SYN2026ECE015,Java Programming,Oracle,2024-01-26
+SYN2026MEC010,Git & GitHub,Coursera,2024-08-20
+SYN2026MEC010,Java Programming,Oracle,2025-03-24
+SYN2026AIM008,Git & GitHub,Coursera,2024-03-02
+SYN2026AIM008,AutoCAD Essentials,Autodesk,2024-08-18
+SYN2026MEC011,AWS Cloud Practitioner,Amazon Web Services,2025-07-07
+SYN2026MEC011,Project Management Basics,Google,2025-03-22
+SYN2026CSE019,Python for Everybody,Coursera,2025-10-05
+SYN2026CSE019,Project Management Basics,Google,2025-11-05
+SYN2026CSE019,SQL Fundamentals,Udemy,2025-07-10
+SYN2026MEC012,Machine Learning Specialization,Coursera,2024-06-04
+SYN2026MEC012,Java Programming,Oracle,2024-06-01
+SYN2026MEC012,Embedded Systems Basics,NPTEL,2024-08-15
+SYN2026MEC012,Azure Fundamentals,Microsoft,2025-01-18
+SYN2026CIV012,Data Structures Bootcamp,NPTEL,2025-10-08
+SYN2026ELE011,Data Structures Bootcamp,NPTEL,2024-03-27
+SYN2026ELE012,AWS Cloud Practitioner,Amazon Web Services,2025-01-13
+SYN2026ELE012,Azure Fundamentals,Microsoft,2024-12-03
+SYN2026MEC013,Python for Everybody,Coursera,2025-01-23
+SYN2026MEC013,Embedded Systems Basics,NPTEL,2024-03-07
+SYN2026CSE020,AutoCAD Essentials,Autodesk,2024-05-11
+SYN2026CSE020,Communication Skills,NPTEL,2025-07-23
+SYN2026AIM009,Project Management Basics,Google,2024-01-23
+SYN2026CSE021,Azure Fundamentals,Microsoft,2024-09-16
+SYN2026CSE021,AWS Cloud Practitioner,Amazon Web Services,2024-08-09
+SYN2026CSE021,Machine Learning Specialization,Coursera,2024-03-30
+SYN2026ITD010,Java Programming,Oracle,2024-08-27
+SYN2026ECE016,AutoCAD Essentials,Autodesk,2024-12-30
+SYN2026ECE016,Azure Fundamentals,Microsoft,2024-07-10
+SYN2026ECE016,Communication Skills,NPTEL,2024-04-10
+SYN2026ECE016,SQL Fundamentals,Udemy,2025-10-23
+SYN2026CSE022,Machine Learning Specialization,Coursera,2025-08-01
+SYN2026CSE022,SQL Fundamentals,Udemy,2024-11-08
+SYN2026ELE014,Embedded Systems Basics,NPTEL,2024-12-13
+SYN2026ELE014,Project Management Basics,Google,2024-11-06
+SYN2026AIM010,Git & GitHub,Coursera,2024-07-30
+SYN2026AIM010,Python for Everybody,Coursera,2025-04-06
+SYN2026AIM010,Azure Fundamentals,Microsoft,2025-01-09
+SYN2026ELE015,SQL Fundamentals,Udemy,2024-04-12
+SYN2026ELE015,Machine Learning Specialization,Coursera,2024-11-15
+SYN2026CIV013,Project Management Basics,Google,2024-05-30
+SYN2026CIV013,Machine Learning Specialization,Coursera,2024-12-17
+SYN2026ECE017,Python for Everybody,Coursera,2024-11-04
+SYN2026ECE017,Azure Fundamentals,Microsoft,2024-02-20
+SYN2026CSE023,Git & GitHub,Coursera,2024-08-08
+SYN2026ECE018,Machine Learning Specialization,Coursera,2025-06-13
+SYN2026ECE018,Git & GitHub,Coursera,2024-11-20

@@ -1,0 +1,14 @@
+[
+ {"q": "What minimum CGPA do I need to register for placements?", "expected": "Placement Eligibility Policy"},
+ {"q": "Can I sit for another drive after accepting an offer?", "expected": "One Offer Policy"},
+ {"q": "How should I prepare for SQL joins in interviews?", "expected": "SQL Interview Preparation Guide"},
+ {"q": "Which data structures should I study first?", "expected": "Data Structures and Algorithms Roadmap"},
+ {"q": "How do I structure answers in an HR interview?", "expected": "Communication and Group Discussion Guidelines"},
+ {"q": "What are the required skills for the Nimbus Systems software engineer role?", "expected": "Nimbus Systems - Software Engineer"},
+ {"q": "Can I upload a scanned resume image?", "expected": "Resume Guidelines"},
+ {"q": "How much attendance is needed for the training completion certificate?", "expected": "Training Programme Attendance Policy"},
+ {"q": "What happens if I have active backlogs?", "expected": "Placement Eligibility Policy"},
+ {"q": "Within how many days must I submit an offer letter?", "expected": "One Offer Policy"},
+ {"q": "How long should a fresher resume be?", "expected": "Resume Guidelines"},
+ {"q": "How is skill improvement measured after a training programme?", "expected": "Training Programme Attendance Policy"}
+]

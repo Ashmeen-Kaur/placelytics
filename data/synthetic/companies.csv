@@ -1,0 +1,16 @@
+name,industry,role,minimum_cgpa,minimum_readiness,required_skills,preferred_skills,package_min,package_max,description
+Nimbus Systems,Software & Cloud,Software Engineer,7.0,40,Python|DSA|DBMS,Docker|AWS|Git,8.0,14.0,Build scalable cloud services in a product engineering team.
+Aurora Analytics,Data & Analytics,Data Analyst,6.5,0,SQL|Data Analysis|Python,Data Visualization|Statistics,5.0,9.0,Turn business data into dashboards and decisions for retail clients.
+Quantum Leap AI,Artificial Intelligence,ML Engineer,7.5,50,Python|Machine Learning|Statistics,Docker|AWS|DSA,10.0,18.0,Develop and deploy machine learning models for vision and NLP products.
+Pixel Forge Technologies,Web Products,Full Stack Developer,7.0,0,JavaScript|React|Node.js,DBMS|Git|Docker,6.0,12.0,Create modern web applications for SaaS customers.
+Meridian Infotech,IT Services,Associate Software Engineer,6.0,0,Java|OOP|SQL,DSA|Git,4.0,7.0,Join a large services team delivering enterprise Java applications.
+CoreWave Networks,Networking,Network Engineer,6.5,0,Computer Networks|Operating Systems,C++|Python,5.0,9.0,"Design, monitor and secure enterprise network infrastructure."
+Helix Embedded Labs,Embedded & IoT,Embedded Engineer,7.0,0,Embedded Systems|C++|Circuit Design,MATLAB|Python,5.0,10.0,Firmware and hardware bring-up for IoT devices.
+Voltedge Power Solutions,Power & Energy,Graduate Engineer Trainee (Electrical),6.5,0,Power Systems|Circuit Design,MATLAB|Embedded Systems,4.0,7.0,Grid automation and power-electronics projects.
+Titan Motion Works,Manufacturing,Design Engineer,6.5,0,AutoCAD|SolidWorks,MATLAB|Statistics,4.0,8.0,Mechanical design for automotive components.
+Granite Infra Group,Construction & Infrastructure,Site / Structural Engineer,6.0,0,Structural Analysis|AutoCAD,MATLAB,3.5,6.0,Structural design and site supervision for urban infrastructure.
+Lumina Data Labs,Data Science,Data Scientist,8.0,55,Python|Machine Learning|SQL|Statistics,Data Visualization|AWS,12.0,20.0,Applied data science for forecasting and optimisation problems.
+Orbit Cloud Services,Cloud & DevOps,Cloud Engineer,7.0,0,AWS|Docker|Git,Python|Computer Networks,7.0,13.0,Automate infrastructure and CI/CD pipelines.
+Vertex Consulting,Consulting,Technology Analyst,7.0,0,SQL|Communication|Problem Solving,Python|Data Visualization,6.0,10.0,Client-facing analysis and solution design.
+BlueRiver Digital,Fintech,Backend Developer,7.5,45,Java|DBMS|DSA|OOP,Docker|AWS|Node.js,8.0,15.0,Build low-latency payment and ledger services.
+Sparkline Solutions,IT Services,Support & QA Engineer,6.0,0,Problem Solving|Communication,SQL|Python,3.5,5.5,Quality assurance and customer-facing technical support.

@@ -1,0 +1,4 @@
+name,industry,role,minimum_cgpa,minimum_readiness,required_skills,preferred_skills,description
+Orion Cloud Labs,Cloud & DevOps,Platform Engineer,7.0,40,Python|Docker|Kubernetes,AWS|Git,Builds and runs container platforms for SaaS customers.
+Zenith Analytics,Data & Analytics,Business Intelligence Analyst,6.5,35,SQL|Python|Tableau,Statistics|Data Visualization,Turns sales data into dashboards for retail clients.
+Pioneer Web Studio,Web Products,Backend Developer,7.2,0,Python|REST API Design|SQL,Docker|Git,Designs REST backends for startups.
